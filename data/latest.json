@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "snapshotId": "2026-12-03_01-00",
-    "updatedAt": "2026-12-03 01:58:43",
-    "totalSitesWithAlarms": 51,
-    "totalDistinctIssues": 121,
-    "totalRawAlarms": 121,
+    "snapshotId": "2026-12-04_05-00",
+    "updatedAt": "2026-12-04 05:57:49",
+    "totalSitesWithAlarms": 49,
+    "totalDistinctIssues": 116,
+    "totalRawAlarms": 116,
     "severityCounts": {
-      "red": 117,
-      "orange": 4,
+      "red": 111,
+      "orange": 5,
       "white": 0
     }
   },
@@ -15,18 +15,18 @@
     "typeDistribution": [
       {
         "type": "裝置斷訊",
-        "count": 99,
-        "percentage": 81.8
+        "count": 95,
+        "percentage": 81.9
       },
       {
         "type": "系統未連線",
-        "count": 18,
-        "percentage": 14.9
+        "count": 16,
+        "percentage": 13.8
       },
       {
         "type": "部份通訊異常",
-        "count": 4,
-        "percentage": 3.3
+        "count": 5,
+        "percentage": 4.3
       }
     ],
     "siteRankings": [
@@ -57,7 +57,7 @@
           "部份通訊異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "新陽",
@@ -84,7 +84,7 @@
           "部份通訊異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "高振二期",
@@ -108,7 +108,7 @@
           "裝置斷訊": 9
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "台南機場",
@@ -132,7 +132,7 @@
           "裝置斷訊": 9
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "恒美",
@@ -153,7 +153,7 @@
           "裝置斷訊": 6
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "東和二期",
@@ -173,7 +173,7 @@
           "裝置斷訊": 5
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "東和一期",
@@ -193,26 +193,7 @@
           "裝置斷訊": 5
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
-      },
-      {
-        "factoryName": "總福塑膠",
-        "county": "台中市",
-        "maintainer": "汪順發",
-        "distinctIssuesCount": 4,
-        "totalRawAlarms": 4,
-        "devicesCount": 4,
-        "devicesList": [
-          "Inv01",
-          "Inv02",
-          "Inv03",
-          "Inv04"
-        ],
-        "alarmTypeCounts": {
-          "裝置斷訊": 4
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "彩邦界(仁德廠)",
@@ -231,7 +212,7 @@
           "裝置斷訊": 4
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "高振一期",
@@ -249,7 +230,7 @@
           "裝置斷訊": 3
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "嘉惠",
@@ -267,7 +248,7 @@
           "裝置斷訊": 3
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "FCS4期",
@@ -285,7 +266,7 @@
           "裝置斷訊": 3
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "仁美商標",
@@ -304,7 +285,7 @@
           "部份通訊異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "北歐之光",
@@ -321,7 +302,7 @@
           "裝置斷訊": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "雲豹-路竹三爺埤第三型",
@@ -338,7 +319,7 @@
           "裝置斷訊": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "奇樺科技",
@@ -356,7 +337,7 @@
           "部份通訊異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "大南方資源再生",
@@ -373,7 +354,7 @@
           "裝置斷訊": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "FCS6期",
@@ -390,23 +371,7 @@
           "裝置斷訊": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
-      },
-      {
-        "factoryName": "新陽能源英茂",
-        "county": "桃園市",
-        "maintainer": "羅健國",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "系統斷線"
-        ],
-        "alarmTypeCounts": {
-          "系統未連線": 1
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "正鶴",
@@ -422,7 +387,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "鳳山圳滯洪池",
@@ -438,7 +403,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "凌嘉科技",
@@ -454,7 +419,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "楠梓污水廠三期",
@@ -470,23 +435,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
-      },
-      {
-        "factoryName": "FCS5期",
-        "county": "台南市",
-        "maintainer": "維運一課",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "系統斷線"
-        ],
-        "alarmTypeCounts": {
-          "系統未連線": 1
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-03 00:45:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "Chemik Y1-3B",
@@ -502,7 +451,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "芳生螺絲",
@@ -518,7 +467,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "安德順(裕益嘉太廠)",
@@ -534,7 +483,23 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
+      },
+      {
+        "factoryName": "總福塑膠",
+        "county": "台中市",
+        "maintainer": "汪順發",
+        "distinctIssuesCount": 1,
+        "totalRawAlarms": 1,
+        "devicesCount": 1,
+        "devicesList": [
+          "系統斷線"
+        ],
+        "alarmTypeCounts": {
+          "系統未連線": 1
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "奇景總部停車場",
@@ -550,7 +515,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "Chemik Y1-4A",
@@ -566,7 +531,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "富士電子",
@@ -582,7 +547,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "新大",
@@ -598,7 +563,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "穩懋龜山廠_停車場",
@@ -614,7 +579,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "東和家樂福",
@@ -630,7 +595,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "BM7倉庫&BM10倉庫(一期)",
@@ -646,7 +611,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "裕益竹北廠",
@@ -659,10 +624,10 @@
           "系統斷線"
         ],
         "alarmTypeCounts": {
-          "系統未連線": 1
+          "部份通訊異常": 1
         },
-        "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "worstColor": "orange",
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "Chemik Y1-5A",
@@ -678,7 +643,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "路竹王祈仁",
@@ -694,7 +659,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "益網雙拋測試_受興一期",
@@ -710,7 +675,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "東哥二期",
@@ -726,7 +691,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "Chemik Y1-4B",
@@ -742,7 +707,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "益網雙拋測試_東和四",
@@ -758,7 +723,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "Chemik Y1-2B",
@@ -774,7 +739,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "特力家居高雄館",
@@ -790,7 +755,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "安南賴候淑貞",
@@ -806,7 +771,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "雲豹-路竹三爺埤第一型",
@@ -822,7 +787,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "新碩化工",
@@ -838,7 +803,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "Chemik Y1-2A",
@@ -854,7 +819,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "宜春企業(宜春新廠)",
@@ -870,7 +835,7 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       },
       {
         "factoryName": "Chemik Y1-1A",
@@ -886,7 +851,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "Chemik Y1-3A",
@@ -902,7 +867,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:15:00"
       },
       {
         "factoryName": "芳德五期",
@@ -918,44 +883,39 @@
           "裝置斷訊": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-03 00:00:00"
+        "latestTime": "2026-12-04 00:00:00"
       }
     ],
     "countyDistribution": [
       {
         "county": "台南市",
-        "count": 47,
-        "percentage": 38.8
+        "count": 46,
+        "percentage": 39.7
       },
       {
         "county": "高雄市",
         "count": 23,
-        "percentage": 19.0
+        "percentage": 19.8
       },
       {
         "county": "台中市",
-        "count": 19,
-        "percentage": 15.7
+        "count": 16,
+        "percentage": 13.8
       },
       {
         "county": "雲林縣",
         "count": 12,
-        "percentage": 9.9
+        "percentage": 10.3
       },
       {
         "county": "彰化縣",
         "count": 9,
-        "percentage": 7.4
+        "percentage": 7.8
       },
       {
         "county": "嘉義縣",
         "count": 4,
-        "percentage": 3.3
-      },
-      {
-        "county": "桃園市",
-        "count": 3,
-        "percentage": 2.5
+        "percentage": 3.4
       },
       {
         "county": "台北市",
@@ -963,61 +923,66 @@
         "percentage": 1.7
       },
       {
+        "county": "桃園市",
+        "count": 2,
+        "percentage": 1.7
+      },
+      {
         "county": "新竹縣",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       },
       {
         "county": "-",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       }
     ],
     "maintainerDistribution": [
       {
         "maintainer": "維運一課",
-        "count": 43,
-        "percentage": 35.5
+        "count": 42,
+        "percentage": 36.2
       },
       {
         "maintainer": "汪順發",
-        "count": 17,
-        "percentage": 14.0
+        "count": 14,
+        "percentage": 12.1
       },
       {
         "maintainer": "羅健國",
-        "count": 14,
-        "percentage": 11.6
+        "count": 13,
+        "percentage": 11.2
       },
       {
         "maintainer": "-",
         "count": 11,
-        "percentage": 9.1
+        "percentage": 9.5
       },
       {
         "maintainer": "維運二課",
         "count": 10,
-        "percentage": 8.3
+        "percentage": 8.6
       },
       {
         "maintainer": "王永晴",
         "count": 7,
-        "percentage": 5.8
+        "percentage": 6.0
       },
       {
         "maintainer": "李孟家",
         "count": 6,
-        "percentage": 5.0
+        "percentage": 5.2
       },
       {
         "maintainer": "郭文奇",
         "count": 4,
-        "percentage": 3.3
+        "percentage": 3.4
       },
       {
         "maintainer": "姜興中",
         "count": 3,
-        "percentage": 2.5
+        "percentage": 2.6
       },
       {
         "maintainer": "李昀璁",
@@ -1027,22 +992,22 @@
       {
         "maintainer": "楊智傑",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       },
       {
         "maintainer": "維運二課-汪順發",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       },
       {
         "maintainer": "維運三課ROY",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       },
       {
         "maintainer": "NA",
         "count": 1,
-        "percentage": 0.8
+        "percentage": 0.9
       }
     ]
   },
@@ -1054,11 +1019,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-1A 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1075,11 +1040,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-2A 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1096,11 +1061,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-2B 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1117,11 +1082,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-3A 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1138,11 +1103,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-3B 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1159,11 +1124,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-4A 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1180,11 +1145,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-4B 斷線，最後一筆資料時間為2026-11-20 13:23",
@@ -1201,35 +1166,14 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "Chemik Y1-5A 斷線，最後一筆資料時間為2026-11-20 13:23",
-          "errMsg": "",
-          "level": 6,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "FCS5期",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "系統斷線",
-      "lastAlarmType": "系統未連線",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:45:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:45:00.018+08:00",
-          "alarmType": "系統未連線",
-          "inv": null,
-          "desc": "FCS5期 斷線，最後一筆資料時間為2026-12-03 00:11",
           "errMsg": "",
           "level": 6,
           "colorLabel": "red"
@@ -1243,11 +1187,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "凌嘉科技 斷線，最後一筆資料時間為2000-01-01 00:01",
@@ -1264,14 +1208,14 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
-          "desc": "富士電子 斷線，最後一筆資料時間為2026-12-02 20:17",
+          "desc": "富士電子 斷線，最後一筆資料時間為2026-12-03 20:17",
           "errMsg": "",
           "level": 6,
           "colorLabel": "red"
@@ -1285,35 +1229,14 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "新大 斷線，最後一筆資料時間為2026-10-24 00:32",
-          "errMsg": "",
-          "level": 6,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽能源英茂",
-      "county": "桃園市",
-      "maintainer": "羅健國",
-      "which": "系統斷線",
-      "lastAlarmType": "系統未連線",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
-          "alarmType": "系統未連線",
-          "inv": null,
-          "desc": "新陽能源英茂 斷線，最後一筆資料時間為2026-11-30 17:45",
           "errMsg": "",
           "level": 6,
           "colorLabel": "red"
@@ -1327,11 +1250,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "東哥二期 斷線，最後一筆資料時間為2026-11-17 16:34",
@@ -1348,11 +1271,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "益網雙拋測試_受興一期 斷線，最後一筆資料時間為2000-01-01 00:01",
@@ -1369,11 +1292,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "益網雙拋測試_東和四 斷線，最後一筆資料時間為2026-11-02 14:16",
@@ -1390,11 +1313,11 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "穩懋龜山廠_停車場 斷線，最後一筆資料時間為2026-10-29 09:41",
@@ -1405,20 +1328,20 @@
       ]
     },
     {
-      "factoryName": "裕益竹北廠",
-      "county": "新竹縣",
-      "maintainer": "維運二課",
+      "factoryName": "總福塑膠",
+      "county": "台中市",
+      "maintainer": "汪順發",
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:15:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.011+08:00",
+          "timestamp": "2026-12-04T00:15:00.981+08:00",
           "alarmType": "系統未連線",
           "inv": null,
-          "desc": "裕益竹北廠 斷線，最後一筆資料時間為2026-12-02 18:35",
+          "desc": "總福塑膠 斷線，最後一筆資料時間為2026-12-03 23:20",
           "errMsg": "",
           "level": 6,
           "colorLabel": "red"
@@ -1432,14 +1355,14 @@
       "which": "Inv06",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 6,
-          "desc": "BM7倉庫&BM10倉庫(一期) 第6台Inverter(SN碼: 69.09KWp)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "BM7倉庫&BM10倉庫(一期) 第6台Inverter(SN碼: 69.09KWp)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "BM7倉庫&BM10倉庫(一期)_inv6_inv",
           "level": 3,
           "colorLabel": "red"
@@ -1453,14 +1376,14 @@
       "which": "Inv13",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 13,
-          "desc": "FCS4期 第13台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "FCS4期 第13台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "FCS4期_inv13_inv",
           "level": 3,
           "colorLabel": "red"
@@ -1474,14 +1397,14 @@
       "which": "Inv05",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 5,
-          "desc": "FCS4期 第5台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "FCS4期 第5台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "FCS4期_inv5_inv",
           "level": 3,
           "colorLabel": "red"
@@ -1495,36 +1418,15 @@
       "which": "Inv14",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 14,
-          "desc": "FCS4期 第14台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "FCS4期 第14台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "FCS4期_inv14_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "FCS6期",
-      "county": "台南市",
-      "maintainer": "王永晴",
-      "which": "ProtectionRelay01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": "ProtectionRelay01",
-          "desc": "FCS6期 裝置ProtectionRelay01斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "FCS6期_deviceProtectionRelay01",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1537,15 +1439,36 @@
       "which": "Shihlin SPM3",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "Shihlin SPM3",
-          "desc": "FCS6期 裝置Shihlin SPM3斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "FCS6期 裝置Shihlin SPM3斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "FCS6期_deviceShihlin SPM3",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "FCS6期",
+      "county": "台南市",
+      "maintainer": "王永晴",
+      "which": "ProtectionRelay01",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": "ProtectionRelay01",
+          "desc": "FCS6期 裝置ProtectionRelay01斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "FCS6期_deviceProtectionRelay01",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1558,14 +1481,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "仁美商標 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "仁美商標 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "仁美商標_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -1579,15 +1502,36 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "仁美商標 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "仁美商標 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "仁美商標_deviceLV_Meter",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "北歐之光",
+      "county": "台北市",
+      "maintainer": "李昀璁",
+      "which": "Inv02",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 2,
+          "desc": "北歐之光 第2台Inverter(SN碼: TOUGH 4000 4.23k)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "北歐之光_inv2_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1600,36 +1544,15 @@
       "which": "Inv01",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 1,
-          "desc": "北歐之光 第1台Inverter(SN碼: TOUGH Pro 4.23k)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "北歐之光 第1台Inverter(SN碼: TOUGH Pro 4.23k)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "北歐之光_inv1_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "北歐之光",
-      "county": "台北市",
-      "maintainer": "李昀璁",
-      "which": "Inv02",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 2,
-          "desc": "北歐之光 第2台Inverter(SN碼: TOUGH 4000 4.23k)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "北歐之光_inv2_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1639,18 +1562,18 @@
       "factoryName": "台南機場",
       "county": "台南市",
       "maintainer": "維運一課",
-      "which": "Inv02",
+      "which": "Inv13",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
-          "inv": 2,
-          "desc": "台南機場 第2台Inverter(SN碼: A2-16.64kWp亞力TOUGH)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv2_inv",
+          "inv": 13,
+          "desc": "台南機場 第13台Inverter(SN碼: E1-17.42kWp亞力TOUGH)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv13_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1663,15 +1586,99 @@
       "which": "Inv10",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 10,
-          "desc": "台南機場 第10台Inverter(SN碼: C2-21.84kWp亞力TOUGH)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台南機場 第10台Inverter(SN碼: C2-21.84kWp亞力TOUGH)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台南機場_inv10_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台南機場",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv14",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 14,
+          "desc": "台南機場 第14台Inverter(SN碼: F1-17.42kWp亞力TOUGH(F1-1串列絕緣異常))斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv14_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台南機場",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv16",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 16,
+          "desc": "台南機場 第16台Inverter(SN碼: F3-17.42kWp亞力Plus)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv16_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台南機場",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv09",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 9,
+          "desc": "台南機場 第9台Inverter(SN碼: C1-21.84kWp亞力TOUGH)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv9_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台南機場",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv12",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 12,
+          "desc": "台南機場 第12台Inverter(SN碼: D2-16.64kWp亞力Plus )斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv12_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1684,14 +1691,14 @@
       "which": "Inv11",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 11,
-          "desc": "台南機場 第11台Inverter(SN碼: D1-20.8kWp亞力Plus)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台南機場 第11台Inverter(SN碼: D1-20.8kWp亞力Plus)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台南機場_inv11_inv",
           "level": 3,
           "colorLabel": "red"
@@ -1705,14 +1712,14 @@
       "which": "Inv15",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 15,
-          "desc": "台南機場 第15台Inverter(SN碼: F2-17.42kWp亞力TOUGH)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台南機場 第15台Inverter(SN碼: F2-17.42kWp亞力TOUGH)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台南機場_inv15_inv",
           "level": 3,
           "colorLabel": "red"
@@ -1723,228 +1730,18 @@
       "factoryName": "台南機場",
       "county": "台南市",
       "maintainer": "維運一課",
-      "which": "Inv12",
+      "which": "Inv02",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
-          "inv": 12,
-          "desc": "台南機場 第12台Inverter(SN碼: D2-16.64kWp亞力Plus )斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv12_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台南機場",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv16",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 16,
-          "desc": "台南機場 第16台Inverter(SN碼: F3-17.42kWp亞力Plus)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv16_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台南機場",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv14",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 14,
-          "desc": "台南機場 第14台Inverter(SN碼: F1-17.42kWp亞力TOUGH(F1-1串列絕緣異常))斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv14_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台南機場",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv13",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 13,
-          "desc": "台南機場 第13台Inverter(SN碼: E1-17.42kWp亞力TOUGH)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv13_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台南機場",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv09",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 9,
-          "desc": "台南機場 第9台Inverter(SN碼: C1-21.84kWp亞力TOUGH)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台南機場_inv9_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv04",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 4,
-          "desc": "台瑞電氣 第4台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv4_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv10",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 10,
-          "desc": "台瑞電氣 第10台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv10_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv05",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 5,
-          "desc": "台瑞電氣 第5台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv5_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv11",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 11,
-          "desc": "台瑞電氣 第11台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv11_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv12",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 12,
-          "desc": "台瑞電氣 第12台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv12_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv08",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 8,
-          "desc": "台瑞電氣 第8台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv8_inv",
+          "inv": 2,
+          "desc": "台南機場 第2台Inverter(SN碼: A2-16.64kWp亞力TOUGH)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台南機場_inv2_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -1957,78 +1754,15 @@
       "which": "Inv02",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 2,
-          "desc": "台瑞電氣 第2台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台瑞電氣 第2台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台瑞電氣_inv2_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv09",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 9,
-          "desc": "台瑞電氣 第9台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv9_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv07",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 7,
-          "desc": "台瑞電氣 第7台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv7_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "台瑞電氣",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv06",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 6,
-          "desc": "台瑞電氣 第6台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "台瑞電氣_inv6_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2041,15 +1775,120 @@
       "which": "Inv03",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 3,
-          "desc": "台瑞電氣 第3台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台瑞電氣 第3台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台瑞電氣_inv3_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv09",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 9,
+          "desc": "台瑞電氣 第9台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv9_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv04",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 4,
+          "desc": "台瑞電氣 第4台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv4_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv08",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 8,
+          "desc": "台瑞電氣 第8台Inverter(SN碼: 亞力 Tough)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv8_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv07",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 7,
+          "desc": "台瑞電氣 第7台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv7_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv11",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 11,
+          "desc": "台瑞電氣 第11台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv11_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2062,15 +1901,99 @@
       "which": "Inv01",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 1,
-          "desc": "台瑞電氣 第1台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "台瑞電氣 第1台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "台瑞電氣_inv1_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv10",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 10,
+          "desc": "台瑞電氣 第10台Inverter(SN碼: 盈正)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv10_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv12",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 12,
+          "desc": "台瑞電氣 第12台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv12_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv05",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 5,
+          "desc": "台瑞電氣 第5台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv5_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "台瑞電氣",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv06",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 6,
+          "desc": "台瑞電氣 第6台Inverter(SN碼: 亞力Pro 5.52kWp)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "台瑞電氣_inv6_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2083,14 +2006,14 @@
       "which": "ADAM-4117",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "ADAM-4117",
-          "desc": "嘉惠 裝置ADAM-4117斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "嘉惠 裝置ADAM-4117斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "嘉惠_deviceADAM-4117",
           "level": 3,
           "colorLabel": "red"
@@ -2104,14 +2027,14 @@
       "which": "Inv05",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 5,
-          "desc": "嘉惠 第5台Inverter(SN碼: Allis_Trinergy_PLUS_25kW_現場5)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "嘉惠 第5台Inverter(SN碼: Allis_Trinergy_PLUS_25kW_現場5)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "嘉惠_inv5_inv",
           "level": 3,
           "colorLabel": "red"
@@ -2125,36 +2048,15 @@
       "which": "Inv04",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 4,
-          "desc": "嘉惠 第4台Inverter(SN碼: Allis_Tough_3P_20K _現場2)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "嘉惠 第4台Inverter(SN碼: Allis_Tough_3P_20K _現場2)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "嘉惠_inv4_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "大南方資源再生",
-      "county": "台南市",
-      "maintainer": "-",
-      "which": "HV_Meter",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": "HV_Meter",
-          "desc": "大南方資源再生 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "大南方資源再生_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2167,15 +2069,36 @@
       "which": "Inv03",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 3,
-          "desc": "大南方資源再生 第3台Inverter(SN碼: 22KW)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "大南方資源再生 第3台Inverter(SN碼: 22KW)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "大南方資源再生_inv3_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "大南方資源再生",
+      "county": "台南市",
+      "maintainer": "-",
+      "which": "HV_Meter",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": "HV_Meter",
+          "desc": "大南方資源再生 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "大南方資源再生_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2188,14 +2111,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "奇景總部停車場 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "奇景總部停車場 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "奇景總部停車場_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -2209,14 +2132,14 @@
       "which": "ENVtemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "ENVtemp",
-          "desc": "奇樺科技 裝置ENVtemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "奇樺科技 裝置ENVtemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "奇樺科技_deviceENVtemp",
           "level": 3,
           "colorLabel": "red"
@@ -2230,14 +2153,14 @@
       "which": "PVTemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "PVTemp",
-          "desc": "安南賴候淑貞 裝置PVTemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "安南賴候淑貞 裝置PVTemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "安南賴候淑貞_devicePVTemp",
           "level": 3,
           "colorLabel": "red"
@@ -2251,14 +2174,14 @@
       "which": "Inv03",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 3,
-          "desc": "安德順(裕益嘉太廠) 第3台Inverter(SN碼: PrimeVOLT PV-30000S2-U)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "安德順(裕益嘉太廠) 第3台Inverter(SN碼: PrimeVOLT PV-30000S2-U)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "安德順(裕益嘉太廠)_inv3_inv",
           "level": 3,
           "colorLabel": "red"
@@ -2272,15 +2195,36 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "宜春企業(宜春新廠) 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "宜春企業(宜春新廠) 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "宜春企業(宜春新廠)_deviceLV_Meter",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "彩邦界(仁德廠)",
+      "county": "台南市",
+      "maintainer": "-",
+      "which": "Inv03",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 3,
+          "desc": "彩邦界(仁德廠) 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "彩邦界(仁德廠)_inv3_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2293,14 +2237,14 @@
       "which": "Inv01",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 1,
-          "desc": "彩邦界(仁德廠) 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "彩邦界(仁德廠) 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "彩邦界(仁德廠)_inv1_inv",
           "level": 3,
           "colorLabel": "red"
@@ -2314,14 +2258,14 @@
       "which": "Inv04",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 4,
-          "desc": "彩邦界(仁德廠) 第4台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "彩邦界(仁德廠) 第4台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "彩邦界(仁德廠)_inv4_inv",
           "level": 3,
           "colorLabel": "red"
@@ -2335,141 +2279,15 @@
       "which": "Inv02",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 2,
-          "desc": "彩邦界(仁德廠) 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "彩邦界(仁德廠) 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "彩邦界(仁德廠)_inv2_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "彩邦界(仁德廠)",
-      "county": "台南市",
-      "maintainer": "-",
-      "which": "Inv03",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 3,
-          "desc": "彩邦界(仁德廠) 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "彩邦界(仁德廠)_inv3_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "恒美",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv09",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 9,
-          "desc": "恒美 第9台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "恒美_inv9_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "恒美",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv08",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 8,
-          "desc": "恒美 第8台Inverter(SN碼: 亞力 TRINERGY)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "恒美_inv8_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "恒美",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv10",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 10,
-          "desc": "恒美 第10台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "恒美_inv10_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "恒美",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv03",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 3,
-          "desc": "恒美 第3台Inverter(SN碼: 亞力 TRINERGY)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "恒美_inv3_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "恒美",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv02",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 2,
-          "desc": "恒美 第2台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "恒美_inv2_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2482,15 +2300,120 @@
       "which": "Inv05",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 5,
-          "desc": "恒美 第5台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "恒美 第5台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "恒美_inv5_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "恒美",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv09",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 9,
+          "desc": "恒美 第9台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "恒美_inv9_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "恒美",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv02",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 2,
+          "desc": "恒美 第2台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "恒美_inv2_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "恒美",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv08",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 8,
+          "desc": "恒美 第8台Inverter(SN碼: 亞力 TRINERGY)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "恒美_inv8_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "恒美",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv03",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 3,
+          "desc": "恒美 第3台Inverter(SN碼: 亞力 TRINERGY)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "恒美_inv3_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "恒美",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv10",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 10,
+          "desc": "恒美 第10台Inverter(SN碼: 亞力TOUGH 20K)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "恒美_inv10_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2503,57 +2426,15 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "新碩化工 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "新碩化工 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "新碩化工_deviceHV_Meter",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv21",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 21,
-          "desc": "新陽 第21台Inverter(SN碼: 20.8kW)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "新陽_inv21_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv04",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 4,
-          "desc": "新陽 第4台Inverter(SN碼: 22.88kW 2208-99890182D)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "新陽_inv4_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2566,15 +2447,78 @@
       "which": "Inv08",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 8,
-          "desc": "新陽 第8台Inverter(SN碼: 22.88kW)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "新陽 第8台Inverter(SN碼: 22.88kW)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "新陽_inv8_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv19",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 19,
+          "desc": "新陽 第19台Inverter(SN碼: 22.88kW 2416-69520034T)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "新陽_inv19_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv04",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 4,
+          "desc": "新陽 第4台Inverter(SN碼: 22.88kW 2208-99890182D)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "新陽_inv4_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv21",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 21,
+          "desc": "新陽 第21台Inverter(SN碼: 20.8kW)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "新陽_inv21_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2587,15 +2531,57 @@
       "which": "Inv15",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 15,
-          "desc": "新陽 第15台Inverter(SN碼: 22.88kW)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "新陽 第15台Inverter(SN碼: 22.88kW)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "新陽_inv15_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv12",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 12,
+          "desc": "新陽 第12台Inverter(SN碼: 22.88kW 已報價換監控系統)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "新陽_inv12_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv13",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 13,
+          "desc": "新陽 第13台Inverter(SN碼: 22.88kW 2140-79430402D)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "新陽_inv13_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2608,14 +2594,14 @@
       "which": "Inv22",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 22,
-          "desc": "新陽 第22台Inverter(SN碼: 20.8kW 2329-56260024T)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "新陽 第22台Inverter(SN碼: 20.8kW 2329-56260024T)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "新陽_inv22_inv",
           "level": 3,
           "colorLabel": "red"
@@ -2629,57 +2615,15 @@
       "which": "Inv14",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 14,
-          "desc": "新陽 第14台Inverter(SN碼: 22.88kW 2216-50030170D)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "新陽 第14台Inverter(SN碼: 22.88kW 2216-50030170D)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "新陽_inv14_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv13",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 13,
-          "desc": "新陽 第13台Inverter(SN碼: 22.88kW 2140-79430402D)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "新陽_inv13_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv12",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 12,
-          "desc": "新陽 第12台Inverter(SN碼: 22.88kW 已報價換監控系統)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "新陽_inv12_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2692,36 +2636,15 @@
       "which": "Inv06",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 6,
-          "desc": "新陽 第6台Inverter(SN碼: 22.88kW 2208-99890169D)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "新陽 第6台Inverter(SN碼: 22.88kW 2208-99890169D)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "新陽_inv6_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv19",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 19,
-          "desc": "新陽 第19台Inverter(SN碼: 22.88kW 2416-69520034T)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "新陽_inv19_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2731,18 +2654,18 @@
       "factoryName": "東和一期",
       "county": "台南市",
       "maintainer": "維運一課",
-      "which": "HV_Meter",
+      "which": "Inv01",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
-          "inv": "HV_Meter",
-          "desc": "東和一期 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "東和一期_deviceHV_Meter",
+          "inv": 1,
+          "desc": "東和一期 第1台日照計斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "東和一期_irr1",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2755,14 +2678,14 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "東和一期 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和一期 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和一期_deviceLV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -2776,15 +2699,36 @@
       "which": "PVTemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "PVTemp",
-          "desc": "東和一期 裝置PVTemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和一期 裝置PVTemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和一期_devicePVTemp",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "東和一期",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "HV_Meter",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": "HV_Meter",
+          "desc": "東和一期 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "東和一期_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2797,57 +2741,15 @@
       "which": "ENVtemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "ENVtemp",
-          "desc": "東和一期 裝置ENVtemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和一期 裝置ENVtemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和一期_deviceENVtemp",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "東和一期",
-      "county": "台南市",
-      "maintainer": "維運一課",
-      "which": "Inv01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 1,
-          "desc": "東和一期 第1台日照計斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "東和一期_irr1",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "東和二期",
-      "county": "台南市",
-      "maintainer": "王永晴",
-      "which": "PVTemp",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": "PVTemp",
-          "desc": "東和二期 裝置PVTemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "東和二期_devicePVTemp",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2860,36 +2762,15 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "東和二期 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和二期 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和二期_deviceHV_Meter",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "東和二期",
-      "county": "台南市",
-      "maintainer": "王永晴",
-      "which": "Inv01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 1,
-          "desc": "東和二期 第1台日照計斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
-          "errMsg": "東和二期_irr1",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2902,14 +2783,14 @@
       "which": "ENVtemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "ENVtemp",
-          "desc": "東和二期 裝置ENVtemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和二期 裝置ENVtemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和二期_deviceENVtemp",
           "level": 3,
           "colorLabel": "red"
@@ -2923,15 +2804,57 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "東和二期 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和二期 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和二期_deviceLV_Meter",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "東和二期",
+      "county": "台南市",
+      "maintainer": "王永晴",
+      "which": "Inv01",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 1,
+          "desc": "東和二期 第1台日照計斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "東和二期_irr1",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "東和二期",
+      "county": "台南市",
+      "maintainer": "王永晴",
+      "which": "PVTemp",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": "PVTemp",
+          "desc": "東和二期 裝置PVTemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "東和二期_devicePVTemp",
           "level": 3,
           "colorLabel": "red"
         }
@@ -2944,14 +2867,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "東和家樂福 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "東和家樂福 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "東和家樂福_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -2965,14 +2888,14 @@
       "which": "Anemometer",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "Anemometer",
-          "desc": "楠梓污水廠三期 裝置Anemometer斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "楠梓污水廠三期 裝置Anemometer斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "楠梓污水廠三期_deviceAnemometer",
           "level": 3,
           "colorLabel": "red"
@@ -2986,14 +2909,14 @@
       "which": "Inv01",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 1,
-          "desc": "正鶴 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "正鶴 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "正鶴_inv1_inv",
           "level": 3,
           "colorLabel": "red"
@@ -3007,99 +2930,15 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "特力家居高雄館 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "特力家居高雄館 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "特力家居高雄館_deviceLV_Meter",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "總福塑膠",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv02",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 2,
-          "desc": "總福塑膠 第2台Inverter(SN碼: PrimeVOLT_60000T_U)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "總福塑膠_inv2_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "總福塑膠",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 1,
-          "desc": "總福塑膠 第1台Inverter(SN碼: PrimeVOLT_60000T_U)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "總福塑膠_inv1_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "總福塑膠",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv03",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 3,
-          "desc": "總福塑膠 第3台Inverter(SN碼: PrimeVOLT_60000T_U)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "總福塑膠_inv3_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "總福塑膠",
-      "county": "台中市",
-      "maintainer": "汪順發",
-      "which": "Inv04",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 4,
-          "desc": "總福塑膠 第4台Inverter(SN碼: PrimeVOLT_60000T_U)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "總福塑膠_inv4_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3112,14 +2951,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "芳德五期 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "芳德五期 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "芳德五期_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -3133,14 +2972,14 @@
       "which": "LV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "LV_Meter",
-          "desc": "芳生螺絲 裝置LV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "芳生螺絲 裝置LV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "芳生螺絲_deviceLV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -3154,14 +2993,14 @@
       "which": "PVTemp",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "PVTemp",
-          "desc": "路竹王祈仁 裝置PVTemp斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "路竹王祈仁 裝置PVTemp斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "路竹王祈仁_devicePVTemp",
           "level": 3,
           "colorLabel": "red"
@@ -3175,14 +3014,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "雲豹-路竹三爺埤第一型 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "雲豹-路竹三爺埤第一型 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "雲豹-路竹三爺埤第一型_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -3196,14 +3035,14 @@
       "which": "HV_Meter",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "HV_Meter",
-          "desc": "雲豹-路竹三爺埤第三型 裝置HV_Meter斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "雲豹-路竹三爺埤第三型 裝置HV_Meter斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "雲豹-路竹三爺埤第三型_deviceHV_Meter",
           "level": 3,
           "colorLabel": "red"
@@ -3217,36 +3056,15 @@
       "which": "Waterlevel",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "Waterlevel",
-          "desc": "雲豹-路竹三爺埤第三型 裝置Waterlevel斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "雲豹-路竹三爺埤第三型 裝置Waterlevel斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "雲豹-路竹三爺埤第三型_deviceWaterlevel",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "高振一期",
-      "county": "高雄市",
-      "maintainer": "維運一課",
-      "which": "Inv01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 1,
-          "desc": "高振一期 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "高振一期_inv1_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3259,15 +3077,36 @@
       "which": "Inv02",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 2,
-          "desc": "高振一期 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振一期 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振一期_inv2_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "高振一期",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv01",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 1,
+          "desc": "高振一期 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "高振一期_inv1_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3280,15 +3119,57 @@
       "which": "Inv03",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 3,
-          "desc": "高振一期 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振一期 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振一期_inv3_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "高振二期",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv02",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 2,
+          "desc": "高振二期 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "高振二期_inv2_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "高振二期",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv01",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 1,
+          "desc": "高振二期 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "高振二期_inv1_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3301,36 +3182,15 @@
       "which": "Inv03",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 3,
-          "desc": "高振二期 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振二期 第3台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振二期_inv3_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "高振二期",
-      "county": "高雄市",
-      "maintainer": "維運一課",
-      "which": "Inv04",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 4,
-          "desc": "高振二期 第4台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "高振二期_inv4_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3343,57 +3203,15 @@
       "which": "Inv09",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 9,
-          "desc": "高振二期 第9台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振二期 第9台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振二期_inv9_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "高振二期",
-      "county": "高雄市",
-      "maintainer": "維運一課",
-      "which": "Inv01",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 1,
-          "desc": "高振二期 第1台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "高振二期_inv1_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "高振二期",
-      "county": "高雄市",
-      "maintainer": "維運一課",
-      "which": "Inv02",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 2,
-          "desc": "高振二期 第2台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "高振二期_inv2_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3406,36 +3224,15 @@
       "which": "Inv06",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 6,
-          "desc": "高振二期 第6台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振二期 第6台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振二期_inv6_inv",
-          "level": 3,
-          "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "高振二期",
-      "county": "高雄市",
-      "maintainer": "維運一課",
-      "which": "Inv08",
-      "lastAlarmType": "裝置斷訊",
-      "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
-      "impact": 1,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
-          "alarmType": "裝置斷訊",
-          "inv": 8,
-          "desc": "高振二期 第8台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
-          "errMsg": "高振二期_inv8_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3448,14 +3245,14 @@
       "which": "Inv07",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 7,
-          "desc": "高振二期 第7台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振二期 第7台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振二期_inv7_inv",
           "level": 3,
           "colorLabel": "red"
@@ -3469,15 +3266,57 @@
       "which": "Inv05",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": 5,
-          "desc": "高振二期 第5台Inverter(SN碼: N/A)斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00，錯誤訊息: inv",
+          "desc": "高振二期 第5台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
           "errMsg": "高振二期_inv5_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "高振二期",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv04",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 4,
+          "desc": "高振二期 第4台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "高振二期_inv4_inv",
+          "level": 3,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "高振二期",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv08",
+      "lastAlarmType": "裝置斷訊",
+      "lastColorLabel": "red",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "裝置斷訊",
+          "inv": 8,
+          "desc": "高振二期 第8台Inverter(SN碼: N/A)斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00，錯誤訊息: inv",
+          "errMsg": "高振二期_inv8_inv",
           "level": 3,
           "colorLabel": "red"
         }
@@ -3490,14 +3329,14 @@
       "which": "Waterlevel",
       "lastAlarmType": "裝置斷訊",
       "lastColorLabel": "red",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "裝置斷訊",
           "inv": "Waterlevel",
-          "desc": "鳳山圳滯洪池 裝置Waterlevel斷訊，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "鳳山圳滯洪池 裝置Waterlevel斷訊，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "鳳山圳滯洪池_deviceWaterlevel",
           "level": 3,
           "colorLabel": "red"
@@ -3511,14 +3350,14 @@
       "which": "系統斷線",
       "lastAlarmType": "部份通訊異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "部份通訊異常",
           "inv": null,
-          "desc": "仁美商標的環境溫度大於60度C，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "仁美商標的環境溫度大於60度C，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "仁美商標的環境溫度大於60度C",
           "level": 3,
           "colorLabel": "orange"
@@ -3532,14 +3371,14 @@
       "which": "系統斷線",
       "lastAlarmType": "部份通訊異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "部份通訊異常",
           "inv": null,
-          "desc": "台瑞電氣的模組溫度大於80度C，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "台瑞電氣的模組溫度大於80度C，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "台瑞電氣的模組溫度大於80度C",
           "level": 3,
           "colorLabel": "orange"
@@ -3553,14 +3392,14 @@
       "which": "系統斷線",
       "lastAlarmType": "部份通訊異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "部份通訊異常",
           "inv": null,
-          "desc": "奇樺科技的模組溫度大於80度C，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "奇樺科技的模組溫度大於80度C，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "奇樺科技的模組溫度大於80度C",
           "level": 3,
           "colorLabel": "orange"
@@ -3574,15 +3413,36 @@
       "which": "系統斷線",
       "lastAlarmType": "部份通訊異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-03 00:00:00",
+      "time": "2026-12-04 00:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-03T00:00:00.000+08:00",
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
           "alarmType": "部份通訊異常",
           "inv": null,
-          "desc": "新陽的模組溫度大於80度C，時間: 2026-12-02 23:30 到 2026-12-03 00:00",
+          "desc": "新陽的模組溫度大於80度C，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
           "errMsg": "新陽的模組溫度大於80度C",
+          "level": 3,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "裕益竹北廠",
+      "county": "新竹縣",
+      "maintainer": "維運二課",
+      "which": "系統斷線",
+      "lastAlarmType": "部份通訊異常",
+      "lastColorLabel": "orange",
+      "time": "2026-12-04 00:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-04T00:00:00.000+08:00",
+          "alarmType": "部份通訊異常",
+          "inv": null,
+          "desc": "裕益竹北廠的環境溫度大於60度C，時間: 2026-12-03 23:30 到 2026-12-04 00:00",
+          "errMsg": "裕益竹北廠的環境溫度大於60度C",
           "level": 3,
           "colorLabel": "orange"
         }
