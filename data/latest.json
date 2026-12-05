@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "snapshotId": "2026-12-05_12-00",
-    "updatedAt": "2026-12-05 12:02:14",
-    "totalSitesWithAlarms": 83,
-    "totalDistinctIssues": 347,
-    "totalRawAlarms": 692,
+    "snapshotId": "2026-12-05_21-00",
+    "updatedAt": "2026-12-05 21:58:42",
+    "totalSitesWithAlarms": 87,
+    "totalDistinctIssues": 393,
+    "totalRawAlarms": 824,
     "severityCounts": {
-      "red": 139,
-      "orange": 208,
+      "red": 140,
+      "orange": 253,
       "white": 0
     }
   },
@@ -15,28 +15,28 @@
     "typeDistribution": [
       {
         "type": "發電效率不佳",
-        "count": 186,
-        "percentage": 53.6
+        "count": 231,
+        "percentage": 58.8
       },
       {
         "type": "裝置斷訊",
         "count": 100,
-        "percentage": 28.8
+        "percentage": 25.4
       },
       {
         "type": "發電數據異常",
-        "count": 38,
-        "percentage": 11.0
+        "count": 35,
+        "percentage": 8.9
       },
       {
         "type": "系統未連線",
-        "count": 18,
-        "percentage": 5.2
+        "count": 19,
+        "percentage": 4.8
       },
       {
         "type": "部份通訊異常",
-        "count": 5,
-        "percentage": 1.4
+        "count": 8,
+        "percentage": 2.0
       }
     ],
     "siteRankings": [
@@ -44,11 +44,12 @@
         "factoryName": "新陽",
         "county": "雲林縣",
         "maintainer": "羅健國",
-        "distinctIssuesCount": 32,
-        "totalRawAlarms": 71,
-        "devicesCount": 18,
+        "distinctIssuesCount": 36,
+        "totalRawAlarms": 77,
+        "devicesCount": 22,
         "devicesList": [
           "Inv01",
+          "Inv02",
           "Inv03",
           "Inv04",
           "Inv05",
@@ -56,11 +57,14 @@
           "Inv07",
           "Inv08",
           "Inv09",
+          "Inv10",
+          "Inv11",
           "Inv12",
           "Inv13",
           "Inv14",
           "Inv15",
           "Inv16",
+          "Inv18",
           "Inv19",
           "Inv20",
           "Inv21",
@@ -70,12 +74,12 @@
         "alarmTypeCounts": {
           "裝置斷訊": 10,
           "部份通訊異常": 1,
-          "發電數據異常": 6,
+          "發電數據異常": 5,
           "系統未連線": 1,
-          "發電效率不佳": 14
+          "發電效率不佳": 19
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 14:00:00"
       },
       {
         "factoryName": "台瑞電氣",
@@ -146,8 +150,8 @@
         "factoryName": "台南機場",
         "county": "台南市",
         "maintainer": "維運一課",
-        "distinctIssuesCount": 17,
-        "totalRawAlarms": 18,
+        "distinctIssuesCount": 18,
+        "totalRawAlarms": 20,
         "devicesCount": 10,
         "devicesList": [
           "Inv01",
@@ -163,17 +167,17 @@
         ],
         "alarmTypeCounts": {
           "裝置斷訊": 9,
-          "發電效率不佳": 8
+          "發電效率不佳": 9
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 10:30:00"
+        "latestTime": "2026-12-05 15:30:00"
       },
       {
         "factoryName": "鉅橡",
         "county": "台南市",
         "maintainer": "維運一課",
         "distinctIssuesCount": 14,
-        "totalRawAlarms": 16,
+        "totalRawAlarms": 17,
         "devicesCount": 13,
         "devicesList": [
           "Inv01",
@@ -195,7 +199,7 @@
           "發電效率不佳": 13
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 14:30:00"
       },
       {
         "factoryName": "FCS4期",
@@ -251,6 +255,33 @@
         "latestTime": "2026-12-05 11:30:00"
       },
       {
+        "factoryName": "生利二期13區",
+        "county": "屏東縣",
+        "maintainer": "李孟家",
+        "distinctIssuesCount": 12,
+        "totalRawAlarms": 38,
+        "devicesCount": 12,
+        "devicesList": [
+          "Inv01",
+          "Inv02",
+          "Inv07",
+          "Inv14",
+          "Inv15",
+          "Inv18",
+          "Inv19",
+          "Inv20",
+          "Inv22",
+          "Inv23",
+          "Inv24",
+          "Inv25"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 12
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
         "factoryName": "受興二期",
         "county": "台南市",
         "maintainer": "郭文奇",
@@ -298,6 +329,32 @@
         },
         "worstColor": "red",
         "latestTime": "2026-12-05 11:30:00"
+      },
+      {
+        "factoryName": "楠梓污水廠三期",
+        "county": "高雄市",
+        "maintainer": "李孟家",
+        "distinctIssuesCount": 9,
+        "totalRawAlarms": 18,
+        "devicesCount": 9,
+        "devicesList": [
+          "Anemometer",
+          "Inv01",
+          "Inv02",
+          "Inv03",
+          "Inv05",
+          "Inv08",
+          "Inv14",
+          "Inv15",
+          "Inv16"
+        ],
+        "alarmTypeCounts": {
+          "裝置斷訊": 1,
+          "發電數據異常": 1,
+          "發電效率不佳": 7
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 15:30:00"
       },
       {
         "factoryName": "高振二期",
@@ -370,6 +427,29 @@
         "latestTime": "2026-12-05 11:00:00"
       },
       {
+        "factoryName": "矽品-中科廠",
+        "county": "台中市",
+        "maintainer": "維運二課",
+        "distinctIssuesCount": 7,
+        "totalRawAlarms": 12,
+        "devicesCount": 7,
+        "devicesList": [
+          "Anemometer",
+          "Inv01",
+          "Inv14",
+          "Inv15",
+          "Inv37",
+          "Inv47",
+          "Inv57"
+        ],
+        "alarmTypeCounts": {
+          "裝置斷訊": 1,
+          "發電效率不佳": 6
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
         "factoryName": "東和三期",
         "county": "台南市",
         "maintainer": "王永晴",
@@ -414,25 +494,47 @@
         "latestTime": "2026-12-05 10:30:00"
       },
       {
-        "factoryName": "生利二期13區",
-        "county": "屏東縣",
+        "factoryName": "雲豹-路竹三爺埤第三型",
+        "county": "高雄市",
         "maintainer": "李孟家",
         "distinctIssuesCount": 6,
-        "totalRawAlarms": 13,
+        "totalRawAlarms": 19,
         "devicesCount": 6,
         "devicesList": [
+          "HV_Meter",
+          "Inv01",
           "Inv02",
-          "Inv07",
-          "Inv15",
-          "Inv19",
-          "Inv20",
-          "Inv24"
+          "Inv03",
+          "Inv04",
+          "Waterlevel"
+        ],
+        "alarmTypeCounts": {
+          "裝置斷訊": 2,
+          "發電效率不佳": 4
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 12:30:00"
+      },
+      {
+        "factoryName": "日煙國際",
+        "county": "台南市",
+        "maintainer": "維運一課",
+        "distinctIssuesCount": 6,
+        "totalRawAlarms": 16,
+        "devicesCount": 6,
+        "devicesList": [
+          "Inv01",
+          "Inv02",
+          "Inv03",
+          "Inv04",
+          "Inv09",
+          "Inv10"
         ],
         "alarmTypeCounts": {
           "發電效率不佳": 6
         },
         "worstColor": "orange",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 15:00:00"
       },
       {
         "factoryName": "東和一期",
@@ -476,52 +578,11 @@
         "latestTime": "2026-12-05 09:30:00"
       },
       {
-        "factoryName": "雲豹-路竹三爺埤第三型",
-        "county": "高雄市",
-        "maintainer": "李孟家",
-        "distinctIssuesCount": 5,
-        "totalRawAlarms": 17,
-        "devicesCount": 5,
-        "devicesList": [
-          "HV_Meter",
-          "Inv01",
-          "Inv02",
-          "Inv03",
-          "Waterlevel"
-        ],
-        "alarmTypeCounts": {
-          "裝置斷訊": 2,
-          "發電效率不佳": 3
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-05 08:30:00"
-      },
-      {
-        "factoryName": "日煙國際",
-        "county": "台南市",
-        "maintainer": "維運一課",
-        "distinctIssuesCount": 5,
-        "totalRawAlarms": 15,
-        "devicesCount": 5,
-        "devicesList": [
-          "Inv01",
-          "Inv02",
-          "Inv03",
-          "Inv04",
-          "Inv09"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 5
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 11:00:00"
-      },
-      {
         "factoryName": "仁美商標",
         "county": "台南市",
         "maintainer": "郭文奇",
         "distinctIssuesCount": 5,
-        "totalRawAlarms": 10,
+        "totalRawAlarms": 16,
         "devicesCount": 5,
         "devicesList": [
           "HV_Meter",
@@ -533,33 +594,30 @@
         "alarmTypeCounts": {
           "裝置斷訊": 2,
           "部份通訊異常": 1,
-          "發電效率不佳": 1,
-          "發電數據異常": 1
+          "發電效率不佳": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 15:00:00"
       },
       {
-        "factoryName": "楠梓污水廠三期",
+        "factoryName": "芳生螺絲二期",
         "county": "高雄市",
-        "maintainer": "李孟家",
+        "maintainer": "NA",
         "distinctIssuesCount": 5,
-        "totalRawAlarms": 7,
+        "totalRawAlarms": 10,
         "devicesCount": 5,
         "devicesList": [
-          "Anemometer",
-          "Inv01",
-          "Inv03",
-          "Inv05",
-          "Inv08"
+          "Inv13",
+          "Inv14",
+          "Inv15",
+          "Inv17",
+          "Inv19"
         ],
         "alarmTypeCounts": {
-          "裝置斷訊": 1,
-          "發電數據異常": 1,
-          "發電效率不佳": 3
+          "發電效率不佳": 5
         },
-        "worstColor": "red",
-        "latestTime": "2026-12-05 10:30:00"
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:00:00"
       },
       {
         "factoryName": "彩邦界(仁德廠)",
@@ -580,7 +638,27 @@
           "發電數據異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 13:00:00"
+      },
+      {
+        "factoryName": "雲豹-路竹三鎮埤",
+        "county": "高雄市",
+        "maintainer": "李孟家",
+        "distinctIssuesCount": 5,
+        "totalRawAlarms": 7,
+        "devicesCount": 4,
+        "devicesList": [
+          "Inv01",
+          "Inv02",
+          "Inv07",
+          "Inv13"
+        ],
+        "alarmTypeCounts": {
+          "發電數據異常": 3,
+          "發電效率不佳": 2
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 15:30:00"
       },
       {
         "factoryName": "鉅橡三期",
@@ -601,6 +679,44 @@
         },
         "worstColor": "orange",
         "latestTime": "2026-12-05 12:00:00"
+      },
+      {
+        "factoryName": "合昱開發",
+        "county": "高雄市",
+        "maintainer": "維運一課",
+        "distinctIssuesCount": 4,
+        "totalRawAlarms": 16,
+        "devicesCount": 4,
+        "devicesList": [
+          "Inv01",
+          "Inv02",
+          "Inv03",
+          "Inv04"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 4
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
+        "factoryName": "展維實業",
+        "county": "彰化縣",
+        "maintainer": "汪順發",
+        "distinctIssuesCount": 4,
+        "totalRawAlarms": 8,
+        "devicesCount": 4,
+        "devicesList": [
+          "Inv01",
+          "Inv04",
+          "Inv05",
+          "Inv06"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 4
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 14:30:00"
       },
       {
         "factoryName": "芳生螺絲",
@@ -643,24 +759,24 @@
         "latestTime": "2026-12-05 12:00:00"
       },
       {
-        "factoryName": "矽品-中科廠",
-        "county": "台中市",
+        "factoryName": "東毓",
+        "county": "南投縣",
         "maintainer": "維運二課",
         "distinctIssuesCount": 4,
         "totalRawAlarms": 5,
         "devicesCount": 4,
         "devicesList": [
-          "Anemometer",
           "Inv01",
-          "Inv15",
-          "Inv57"
+          "Inv02",
+          "Inv12",
+          "系統斷線"
         ],
         "alarmTypeCounts": {
-          "裝置斷訊": 1,
+          "系統未連線": 1,
           "發電效率不佳": 3
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 19:30:00"
       },
       {
         "factoryName": "正鶴",
@@ -680,7 +796,7 @@
           "發電效率不佳": 2
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 12:30:00"
       },
       {
         "factoryName": "總福塑膠",
@@ -745,7 +861,7 @@
         "county": "台南市",
         "maintainer": "N/A",
         "distinctIssuesCount": 3,
-        "totalRawAlarms": 21,
+        "totalRawAlarms": 29,
         "devicesCount": 3,
         "devicesList": [
           "Inv01",
@@ -753,11 +869,28 @@
           "Inv03"
         ],
         "alarmTypeCounts": {
-          "發電數據異常": 1,
-          "發電效率不佳": 2
+          "發電效率不佳": 3
         },
         "worstColor": "orange",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 15:00:00"
+      },
+      {
+        "factoryName": "欣銓科技鼎興廠TSP2",
+        "county": "新竹縣",
+        "maintainer": "汪順發",
+        "distinctIssuesCount": 3,
+        "totalRawAlarms": 13,
+        "devicesCount": 3,
+        "devicesList": [
+          "Inv01",
+          "Inv02",
+          "Inv03"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 3
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:30:00"
       },
       {
         "factoryName": "受興一期",
@@ -779,14 +912,32 @@
         "latestTime": "2026-12-05 10:00:00"
       },
       {
-        "factoryName": "展維實業",
-        "county": "彰化縣",
+        "factoryName": "欣銓科技鼎興廠TSP1",
+        "county": "新竹縣",
         "maintainer": "汪順發",
         "distinctIssuesCount": 3,
-        "totalRawAlarms": 7,
+        "totalRawAlarms": 8,
         "devicesCount": 3,
         "devicesList": [
           "Inv01",
+          "Inv02",
+          "Inv04"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 3
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
+        "factoryName": "長榮國際儲運一期",
+        "county": "台中市",
+        "maintainer": "汪順發",
+        "distinctIssuesCount": 3,
+        "totalRawAlarms": 6,
+        "devicesCount": 3,
+        "devicesList": [
+          "Inv02",
           "Inv04",
           "Inv05"
         ],
@@ -794,7 +945,7 @@
           "發電效率不佳": 3
         },
         "worstColor": "orange",
-        "latestTime": "2026-12-05 11:00:00"
+        "latestTime": "2026-12-05 15:00:00"
       },
       {
         "factoryName": "北歐之光",
@@ -851,24 +1002,6 @@
         "latestTime": "2026-12-05 00:00:00"
       },
       {
-        "factoryName": "雲豹-路竹三鎮埤",
-        "county": "高雄市",
-        "maintainer": "李孟家",
-        "distinctIssuesCount": 3,
-        "totalRawAlarms": 3,
-        "devicesCount": 3,
-        "devicesList": [
-          "Inv01",
-          "Inv02",
-          "Inv13"
-        ],
-        "alarmTypeCounts": {
-          "發電數據異常": 3
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-05 08:30:00"
-      },
-      {
         "factoryName": "璽富路竹",
         "county": "高雄市",
         "maintainer": "維運一課",
@@ -885,6 +1018,25 @@
         },
         "worstColor": "orange",
         "latestTime": "2026-12-05 10:30:00"
+      },
+      {
+        "factoryName": "BM7倉庫&BM10倉庫(一期)",
+        "county": "台中市",
+        "maintainer": "維運二課-汪順發",
+        "distinctIssuesCount": 3,
+        "totalRawAlarms": 3,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv01",
+          "Inv06"
+        ],
+        "alarmTypeCounts": {
+          "裝置斷訊": 1,
+          "部份通訊異常": 1,
+          "發電數據異常": 1
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 17:00:00"
       },
       {
         "factoryName": "FCS6期",
@@ -924,6 +1076,41 @@
         "latestTime": "2026-12-05 09:00:00"
       },
       {
+        "factoryName": "長榮國際儲運二期",
+        "county": "台中市",
+        "maintainer": "汪順發",
+        "distinctIssuesCount": 2,
+        "totalRawAlarms": 7,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv02",
+          "Inv03"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 2
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
+        "factoryName": "BM10製漿(二期)",
+        "county": "台中市",
+        "maintainer": "維運二課-汪順發",
+        "distinctIssuesCount": 2,
+        "totalRawAlarms": 5,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv01",
+          "Inv08"
+        ],
+        "alarmTypeCounts": {
+          "部份通訊異常": 1,
+          "發電效率不佳": 1
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 16:30:00"
+      },
+      {
         "factoryName": "英業達桃科廠",
         "county": "桃園市",
         "maintainer": "張宇捷",
@@ -956,7 +1143,7 @@
           "發電效率不佳": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
+        "latestTime": "2026-12-05 17:00:00"
       },
       {
         "factoryName": "新陽勤誠興業",
@@ -972,40 +1159,6 @@
         "alarmTypeCounts": {
           "發電數據異常": 1,
           "發電效率不佳": 1
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-05 12:00:00"
-      },
-      {
-        "factoryName": "芳生螺絲二期",
-        "county": "高雄市",
-        "maintainer": "NA",
-        "distinctIssuesCount": 2,
-        "totalRawAlarms": 3,
-        "devicesCount": 2,
-        "devicesList": [
-          "Inv13",
-          "Inv14"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 2
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 11:00:00"
-      },
-      {
-        "factoryName": "BM7倉庫&BM10倉庫(一期)",
-        "county": "台中市",
-        "maintainer": "維運二課-汪順發",
-        "distinctIssuesCount": 2,
-        "totalRawAlarms": 2,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv06"
-        ],
-        "alarmTypeCounts": {
-          "裝置斷訊": 1,
-          "發電數據異常": 1
         },
         "worstColor": "red",
         "latestTime": "2026-12-05 12:00:00"
@@ -1064,6 +1217,24 @@
         "latestTime": "2026-12-05 00:00:00"
       },
       {
+        "factoryName": "特力家居高雄館",
+        "county": "高雄市",
+        "maintainer": "李孟家",
+        "distinctIssuesCount": 2,
+        "totalRawAlarms": 2,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv11",
+          "LV_Meter"
+        ],
+        "alarmTypeCounts": {
+          "裝置斷訊": 1,
+          "發電效率不佳": 1
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-05 15:30:00"
+      },
+      {
         "factoryName": "恒美二期",
         "county": "台南市",
         "maintainer": "郭文奇",
@@ -1079,54 +1250,6 @@
         },
         "worstColor": "orange",
         "latestTime": "2026-12-05 11:00:00"
-      },
-      {
-        "factoryName": "BM10製漿(二期)",
-        "county": "台中市",
-        "maintainer": "維運二課-汪順發",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 4,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv08"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 10:00:00"
-      },
-      {
-        "factoryName": "長榮國際儲運二期",
-        "county": "台中市",
-        "maintainer": "汪順發",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 4,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv03"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 12:00:00"
-      },
-      {
-        "factoryName": "欣銓科技鼎興廠TSP2",
-        "county": "新竹縣",
-        "maintainer": "汪順發",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 3,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv01"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 10:00:00"
       },
       {
         "factoryName": "奇景二廠停車棚",
@@ -1289,6 +1412,22 @@
         "latestTime": "2026-12-05 00:00:00"
       },
       {
+        "factoryName": "奇景光電二廠",
+        "county": "台南市",
+        "maintainer": "維運一課",
+        "distinctIssuesCount": 1,
+        "totalRawAlarms": 1,
+        "devicesCount": 1,
+        "devicesList": [
+          "Inv13"
+        ],
+        "alarmTypeCounts": {
+          "發電效率不佳": 1
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 15:00:00"
+      },
+      {
         "factoryName": "穩懋龜山廠_FAB",
         "county": "桃園市",
         "maintainer": "-",
@@ -1351,22 +1490,6 @@
         },
         "worstColor": "red",
         "latestTime": "2026-12-05 00:00:00"
-      },
-      {
-        "factoryName": "東毓",
-        "county": "南投縣",
-        "maintainer": "維運二課",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv12"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 12:00:00"
       },
       {
         "factoryName": "益網雙拋測試_受興一期",
@@ -1465,38 +1588,6 @@
         "latestTime": "2026-12-05 00:00:00"
       },
       {
-        "factoryName": "特力家居高雄館",
-        "county": "高雄市",
-        "maintainer": "李孟家",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "LV_Meter"
-        ],
-        "alarmTypeCounts": {
-          "裝置斷訊": 1
-        },
-        "worstColor": "red",
-        "latestTime": "2026-12-05 00:00:00"
-      },
-      {
-        "factoryName": "欣銓科技鼎興廠TSP1",
-        "county": "新竹縣",
-        "maintainer": "汪順發",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv02"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-05 10:00:00"
-      },
-      {
         "factoryName": "安南賴候淑貞",
         "county": "台南市",
         "maintainer": "李孟家",
@@ -1577,6 +1668,22 @@
         "latestTime": "2026-12-05 00:00:00"
       },
       {
+        "factoryName": "BM10倉庫(二期)",
+        "county": "台中市",
+        "maintainer": "維運二課-汪順發",
+        "distinctIssuesCount": 1,
+        "totalRawAlarms": 1,
+        "devicesCount": 1,
+        "devicesList": [
+          "Inv01"
+        ],
+        "alarmTypeCounts": {
+          "部份通訊異常": 1
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-05 16:30:00"
+      },
+      {
         "factoryName": "Chemik Y1-1A",
         "county": "彰化縣",
         "maintainer": "維運二課",
@@ -1628,58 +1735,58 @@
     "countyDistribution": [
       {
         "county": "台南市",
-        "count": 156,
-        "percentage": 45.0
+        "count": 159,
+        "percentage": 40.5
       },
       {
         "county": "高雄市",
-        "count": 48,
-        "percentage": 13.8
+        "count": 63,
+        "percentage": 16.0
       },
       {
         "county": "台中市",
-        "count": 40,
-        "percentage": 11.5
+        "count": 50,
+        "percentage": 12.7
       },
       {
         "county": "雲林縣",
-        "count": 33,
-        "percentage": 9.5
+        "count": 37,
+        "percentage": 9.4
       },
       {
         "county": "嘉義縣",
         "count": 24,
-        "percentage": 6.9
+        "percentage": 6.1
       },
       {
         "county": "桃園市",
         "count": 13,
-        "percentage": 3.7
+        "percentage": 3.3
       },
       {
         "county": "彰化縣",
-        "count": 12,
-        "percentage": 3.5
-      },
-      {
-        "county": "新竹縣",
-        "count": 7,
-        "percentage": 2.0
+        "count": 13,
+        "percentage": 3.3
       },
       {
         "county": "屏東縣",
-        "count": 6,
-        "percentage": 1.7
+        "count": 12,
+        "percentage": 3.1
+      },
+      {
+        "county": "新竹縣",
+        "count": 11,
+        "percentage": 2.8
       },
       {
         "county": "南投縣",
-        "count": 4,
-        "percentage": 1.2
+        "count": 7,
+        "percentage": 1.8
       },
       {
         "county": "台北市",
         "count": 3,
-        "percentage": 0.9
+        "percentage": 0.8
       },
       {
         "county": "-",
@@ -1690,83 +1797,83 @@
     "maintainerDistribution": [
       {
         "maintainer": "維運一課",
-        "count": 103,
-        "percentage": 29.7
-      },
-      {
-        "maintainer": "羅健國",
-        "count": 40,
-        "percentage": 11.5
+        "count": 110,
+        "percentage": 28.0
       },
       {
         "maintainer": "汪順發",
-        "count": 36,
-        "percentage": 10.4
+        "count": 45,
+        "percentage": 11.5
+      },
+      {
+        "maintainer": "羅健國",
+        "count": 44,
+        "percentage": 11.2
       },
       {
         "maintainer": "李孟家",
-        "count": 24,
+        "count": 38,
+        "percentage": 9.7
+      },
+      {
+        "maintainer": "維運二課",
+        "count": 27,
         "percentage": 6.9
       },
       {
         "maintainer": "王永晴",
         "count": 23,
-        "percentage": 6.6
+        "percentage": 5.9
       },
       {
         "maintainer": "郭文奇",
         "count": 22,
-        "percentage": 6.3
-      },
-      {
-        "maintainer": "維運二課",
-        "count": 21,
-        "percentage": 6.1
+        "percentage": 5.6
       },
       {
         "maintainer": "姜興中",
         "count": 21,
-        "percentage": 6.1
+        "percentage": 5.3
       },
       {
         "maintainer": "郭明宗",
         "count": 20,
-        "percentage": 5.8
+        "percentage": 5.1
       },
       {
         "maintainer": "-",
         "count": 16,
-        "percentage": 4.6
+        "percentage": 4.1
       },
       {
         "maintainer": "維運二課-汪順發",
-        "count": 5,
-        "percentage": 1.4
+        "count": 8,
+        "percentage": 2.0
+      },
+      {
+        "maintainer": "NA",
+        "count": 6,
+        "percentage": 1.5
       },
       {
         "maintainer": "李昀璁",
         "count": 3,
-        "percentage": 0.9
+        "percentage": 0.8
       },
       {
         "maintainer": "N/A",
         "count": 3,
-        "percentage": 0.9
-      },
-      {
-        "maintainer": "NA",
-        "count": 3,
-        "percentage": 0.9
+        "percentage": 0.8
       },
       {
         "maintainer": "張宇捷",
         "count": 2,
-        "percentage": 0.6
+        "percentage": 0.5
       },
       {
         "maintainer": "黃昱超",
         "count": 2,
-        "percentage": 0.6
+        "percentage": 0.5
       },
       {
         "maintainer": "楊智傑",
@@ -2060,6 +2167,36 @@
       ]
     },
     {
+      "factoryName": "東毓",
+      "county": "南投縣",
+      "maintainer": "維運二課",
+      "which": "系統斷線",
+      "lastAlarmType": "系統未連線",
+      "lastColorLabel": "red",
+      "time": "2026-12-05 19:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:15:00.095+08:00",
+          "alarmType": "系統未連線",
+          "inv": null,
+          "desc": "東毓 斷線，最後一筆資料時間為2026-12-05 12:33",
+          "errMsg": "",
+          "level": 6,
+          "colorLabel": "red"
+        },
+        {
+          "timestamp": "2026-12-05T19:30:00.062+08:00",
+          "alarmType": "系統未連線",
+          "inv": null,
+          "desc": "東毓 斷線，最後一筆資料時間為2026-12-05 18:57",
+          "errMsg": "",
+          "level": 6,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
       "factoryName": "益網雙拋測試_受興一期",
       "county": "台南市",
       "maintainer": "維運三課ROY",
@@ -2171,14 +2308,14 @@
       "which": "Inv06",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 6,
-          "desc": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電，時間: 2026-12-05 16:30 到 2026-12-05 17:00",
           "errMsg": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2192,14 +2329,14 @@
       "which": "Inv04",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 4,
-          "desc": "BM7倉庫(二期)第4台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "BM7倉庫(二期)第4台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 16:30 到 2026-12-05 17:00",
           "errMsg": "BM7倉庫(二期)第4台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2217,10 +2354,10 @@
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 5,
-          "desc": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 16:30 到 2026-12-05 17:00",
           "errMsg": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2247,10 +2384,10 @@
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 13,
-          "desc": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 16:30 到 2026-12-05 17:00",
           "errMsg": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2277,10 +2414,10 @@
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 14,
-          "desc": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-05 16:30 到 2026-12-05 17:00",
           "errMsg": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2314,54 +2451,6 @@
           "errMsg": "FCS6期第6台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
-        }
-      ]
-    },
-    {
-      "factoryName": "仁美商標",
-      "county": "台南市",
-      "maintainer": "郭文奇",
-      "which": "Inv02",
-      "lastAlarmType": "發電數據異常",
-      "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 4,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-05T11:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 2,
-          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 10:30 到 2026-12-05 11:00",
-          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 2,
-          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)MPPT異常(第1串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
-          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)MPPT異常(第1串)",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 2,
-          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
-          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於600W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
-          "alarmType": "發電數據異常",
-          "inv": 2,
-          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
-          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)",
-          "level": 2,
-          "colorLabel": "orange"
         }
       ]
     },
@@ -2441,32 +2530,32 @@
       "which": "系統斷線",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 13:00:00",
       "impact": 3,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": null,
-          "desc": "彩邦界(仁德廠)的整場無有效發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "彩邦界(仁德廠)的整場無有效發電，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
           "errMsg": "彩邦界(仁德廠)的整場無有效發電",
           "level": 2,
           "colorLabel": "orange"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": null,
-          "desc": "彩邦界(仁德廠)的電網電壓異常，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "彩邦界(仁德廠)的電網電壓異常，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
           "errMsg": "彩邦界(仁德廠)的電網電壓異常",
           "level": 2,
           "colorLabel": "orange"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": null,
-          "desc": "彩邦界(仁德廠)的有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "彩邦界(仁德廠)的有日照值但未發電，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
           "errMsg": "彩邦界(仁德廠)的有日照值但未發電",
           "level": 2,
           "colorLabel": "orange"
@@ -2522,23 +2611,23 @@
       "which": "Inv21",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 14:00:00",
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 21,
-          "desc": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
           "errMsg": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電",
           "level": 2,
           "colorLabel": "red"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 21,
-          "desc": "新陽第21台逆變器(SN碼: 20.8kW)有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第21台逆變器(SN碼: 20.8kW)有日照值但未發電，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
           "errMsg": "新陽第21台逆變器(SN碼: 20.8kW)有日照值但未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2552,23 +2641,23 @@
       "which": "Inv12",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 14:00:00",
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 12,
-          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
           "errMsg": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電",
           "level": 2,
           "colorLabel": "red"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 12,
-          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)有日照值但未發電，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
           "errMsg": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)有日照值但未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2582,23 +2671,23 @@
       "which": "Inv15",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 14:00:00",
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 15,
-          "desc": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
           "errMsg": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電",
           "level": 2,
           "colorLabel": "red"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 15,
-          "desc": "新陽第15台逆變器(SN碼: 22.88kW)有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "新陽第15台逆變器(SN碼: 22.88kW)有日照值但未發電，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
           "errMsg": "新陽第15台逆變器(SN碼: 22.88kW)有日照值但未發電",
           "level": 2,
           "colorLabel": "red"
@@ -2732,54 +2821,6 @@
           "inv": 4,
           "desc": "新陽第4台逆變器(SN碼: 22.88kW 2208-99890182D)有日照但串列未發電(第3串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
           "errMsg": "新陽第4台逆變器(SN碼: 22.88kW 2208-99890182D)有日照但串列未發電(第3串)",
-          "level": 2,
-          "colorLabel": "orange"
-        }
-      ]
-    },
-    {
-      "factoryName": "新陽",
-      "county": "雲林縣",
-      "maintainer": "羅健國",
-      "which": "Inv08",
-      "lastAlarmType": "發電數據異常",
-      "lastColorLabel": "orange",
-      "time": "2026-12-05 11:30:00",
-      "impact": 4,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 8,
-          "desc": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 8,
-          "desc": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 8,
-          "desc": "新陽第8台逆變器(SN碼: 22.88kW)MPPT異常(第2串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)MPPT異常(第2串)",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電數據異常",
-          "inv": 8,
-          "desc": "新陽第8台逆變器(SN碼: 22.88kW)有日照但串列未發電(第2串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)有日照但串列未發電(第2串)",
           "level": 2,
           "colorLabel": "orange"
         }
@@ -2999,14 +3040,14 @@
       "which": "系統斷線",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 12:30:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": null,
-          "desc": "正鶴的有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "正鶴的有日照值但未發電，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
           "errMsg": "正鶴的有日照值但未發電",
           "level": 2,
           "colorLabel": "orange"
@@ -3764,126 +3805,6 @@
       ]
     },
     {
-      "factoryName": "福斯商旅頂立台南展示中心",
-      "county": "台南市",
-      "maintainer": "N/A",
-      "which": "Inv01",
-      "lastAlarmType": "發電數據異常",
-      "lastColorLabel": "orange",
-      "time": "2026-12-05 11:30:00",
-      "impact": 12,
-      "allAlarms": [
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T09:00:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電數據異常",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第3串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第3串)",
-          "level": 2,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第4串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第4串)",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第3串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第3串)",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電效率不佳",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於600W/m2",
-          "level": 9,
-          "colorLabel": "orange"
-        },
-        {
-          "timestamp": "2026-12-05T11:30:00.000+08:00",
-          "alarmType": "發電數據異常",
-          "inv": 1,
-          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第4串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
-          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第4串)",
-          "level": 2,
-          "colorLabel": "orange"
-        }
-      ]
-    },
-    {
       "factoryName": "路竹王祈仁",
       "county": "高雄市",
       "maintainer": "李孟家",
@@ -3911,23 +3832,23 @@
       "which": "Inv15",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-05 12:00:00",
+      "time": "2026-12-05 13:00:00",
       "impact": 2,
       "allAlarms": [
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 15,
-          "desc": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)變流器未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)變流器未發電，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
           "errMsg": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)變流器未發電",
           "level": 2,
           "colorLabel": "red"
         },
         {
-          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 15,
-          "desc": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)有日照值但未發電，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "desc": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)有日照值但未發電，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
           "errMsg": "鉅橡第15台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)有日照值但未發電",
           "level": 2,
           "colorLabel": "red"
@@ -6929,8 +6850,8 @@
       "which": "Inv03",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 11:30:00",
-      "impact": 3,
+      "time": "2026-12-05 15:00:00",
+      "impact": 7,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T11:00:00.000+08:00",
@@ -6956,6 +6877,108 @@
           "inv": 3,
           "desc": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
           "errMsg": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 3,
+          "desc": "仁美商標第3台逆變器(SN碼: 40K-M3)MPPT異常(第1串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "仁美商標第3台逆變器(SN碼: 40K-M3)MPPT異常(第1串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 3,
+          "desc": "仁美商標第3台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "仁美商標第3台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 3,
+          "desc": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 13:00 到 2026-12-05 13:30",
+          "errMsg": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 3,
+          "desc": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "仁美商標第3台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "仁美商標",
+      "county": "台南市",
+      "maintainer": "郭文奇",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 6,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T11:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 10:30 到 2026-12-05 11:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)MPPT異常(第1串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)MPPT異常(第1串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:00:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)有日照但串列未發電(第1串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "仁美商標第2台逆變器(SN碼: 40K-M3)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -7304,8 +7327,8 @@
       "which": "Inv16",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 10:30:00",
-      "impact": 2,
+      "time": "2026-12-05 15:30:00",
+      "impact": 3,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:00:00.000+08:00",
@@ -7322,6 +7345,15 @@
           "inv": 16,
           "desc": "台南機場第16台逆變器(SN碼: F3-17.42kWp亞力Plus)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 10:00 到 2026-12-05 10:30",
           "errMsg": "台南機場第16台逆變器(SN碼: F3-17.42kWp亞力Plus)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 16,
+          "desc": "台南機場第16台逆變器(SN碼: F3-17.42kWp亞力Plus)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "台南機場第16台逆變器(SN碼: F3-17.42kWp亞力Plus)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -7469,6 +7501,27 @@
           "inv": 1,
           "desc": "台南機場第1台逆變器(SN碼: A1-15.6kWp施奈德 TL20000E)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 10:00 到 2026-12-05 10:30",
           "errMsg": "台南機場第1台逆變器(SN碼: A1-15.6kWp施奈德 TL20000E)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "台南機場",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv09",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 9,
+          "desc": "台南機場第9台逆變器(SN碼: C1-21.84kWp亞力TOUGH)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "台南機場第9台逆變器(SN碼: C1-21.84kWp亞力TOUGH)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -7820,6 +7873,198 @@
           "inv": 8,
           "desc": "台瑞電氣第8台逆變器(SN碼: 亞力 Tough)效率低於85%，時間: 2026-12-05 09:00 到 2026-12-05 09:30",
           "errMsg": "台瑞電氣第8台逆變器(SN碼: 亞力 Tough)效率低於85%",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "合昱開發",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 10,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第10串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "合昱開發",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv04",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "合昱開發第4台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第4台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "合昱開發第4台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第4台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "合昱開發",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv01",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "合昱開發",
+      "county": "高雄市",
+      "maintainer": "維運一課",
+      "which": "Inv03",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 3,
+          "desc": "合昱開發第3台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "合昱開發第3台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -8381,6 +8626,27 @@
       ]
     },
     {
+      "factoryName": "奇景光電二廠",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv13",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 13,
+          "desc": "奇景光電二廠第13台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "奇景光電二廠第13台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
       "factoryName": "奇景總部停車場",
       "county": "台南市",
       "maintainer": "維運一課",
@@ -8555,6 +8821,27 @@
           "inv": 5,
           "desc": "展維實業第5台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 10:30 到 2026-12-05 11:00",
           "errMsg": "展維實業第5台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "展維實業",
+      "county": "彰化縣",
+      "maintainer": "汪順發",
+      "which": "Inv06",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 6,
+          "desc": "展維實業第6台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "展維實業第6台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -8846,8 +9133,8 @@
       "which": "Inv19",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 11:30:00",
-      "impact": 6,
+      "time": "2026-12-05 14:00:00",
+      "impact": 7,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:00:00.000+08:00",
@@ -8900,6 +9187,15 @@
           "inv": 19,
           "desc": "新陽第19台逆變器(SN碼: 22.88kW 2416-69520034T)MPPT異常(第2串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
           "errMsg": "新陽第19台逆變器(SN碼: 22.88kW 2416-69520034T)MPPT異常(第2串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 19,
+          "desc": "新陽第19台逆變器(SN碼: 22.88kW 2416-69520034T)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "新陽第19台逆變器(SN碼: 22.88kW 2416-69520034T)日照值大於600W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -8996,6 +9292,63 @@
           "inv": 3,
           "desc": "新陽第3台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
           "errMsg": "新陽第3台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv08",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 13:30:00",
+      "impact": 5,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 8,
+          "desc": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 8,
+          "desc": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 8,
+          "desc": "新陽第8台逆變器(SN碼: 22.88kW)MPPT異常(第2串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)MPPT異常(第2串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 8,
+          "desc": "新陽第8台逆變器(SN碼: 22.88kW)有日照但串列未發電(第2串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)有日照但串列未發電(第2串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 8,
+          "desc": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 13:00 到 2026-12-05 13:30",
+          "errMsg": "新陽第8台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -9164,6 +9517,90 @@
           "inv": 16,
           "desc": "新陽第16台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
           "errMsg": "新陽第16台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv10",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 12:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 10,
+          "desc": "新陽第10台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "新陽第10台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv11",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 13:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 11,
+          "desc": "新陽第11台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "新陽第11台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "新陽第2台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "新陽第2台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "新陽",
+      "county": "雲林縣",
+      "maintainer": "羅健國",
+      "which": "Inv18",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 18,
+          "desc": "新陽第18台逆變器(SN碼: 22.88kW)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "新陽第18台逆變器(SN碼: 22.88kW)日照值大於600W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -9506,6 +9943,27 @@
           "inv": 2,
           "desc": "日煙國際第2台逆變器(SN碼: 38.4KWp)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
           "errMsg": "日煙國際第2台逆變器(SN碼: 38.4KWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "日煙國際",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv10",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 10,
+          "desc": "日煙國際第10台逆變器(SN碼: 23.4KWp)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "日煙國際第10台逆變器(SN碼: 23.4KWp)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -9869,6 +10327,48 @@
       ]
     },
     {
+      "factoryName": "東毓",
+      "county": "南投縣",
+      "maintainer": "維運二課",
+      "which": "Inv01",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "東毓第1台逆變器(SN碼: 32.745kWp)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "東毓第1台逆變器(SN碼: 32.745kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "東毓",
+      "county": "南投縣",
+      "maintainer": "維運二課",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "東毓第2台逆變器(SN碼: 32.745kWp)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "東毓第2台逆變器(SN碼: 32.745kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
       "factoryName": "桃苗汽車竹北所",
       "county": "新竹縣",
       "maintainer": "汪順發",
@@ -9944,14 +10444,50 @@
       "which": "Inv01",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 09:00:00",
-      "impact": 1,
+      "time": "2026-12-05 15:30:00",
+      "impact": 5,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:00:00.000+08:00",
           "alarmType": "發電效率不佳",
           "inv": 1,
           "desc": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第19串)，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第22串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第21串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第18串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
           "errMsg": "楠梓污水廠三期第1台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
@@ -9980,6 +10516,117 @@
       ]
     },
     {
+      "factoryName": "楠梓污水廠三期",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "楠梓污水廠三期第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第20串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "楠梓污水廠三期第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "楠梓污水廠三期第2台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第21串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "楠梓污水廠三期第2台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "楠梓污水廠三期",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv14",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 14,
+          "desc": "楠梓污水廠三期第14台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第20串)，時間: 2026-12-05 13:00 到 2026-12-05 13:30",
+          "errMsg": "楠梓污水廠三期第14台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 14,
+          "desc": "楠梓污水廠三期第14台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第19串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "楠梓污水廠三期第14台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "楠梓污水廠三期",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv15",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "楠梓污水廠三期第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第18串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "楠梓污水廠三期第15台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "楠梓污水廠三期第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第23串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "楠梓污水廠三期第15台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "楠梓污水廠三期",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv16",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 16,
+          "desc": "楠梓污水廠三期第16台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第17串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "楠梓污水廠三期第16台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
       "factoryName": "欣銓科技鼎興廠TSP1",
       "county": "新竹縣",
       "maintainer": "汪順發",
@@ -10001,14 +10648,101 @@
       ]
     },
     {
+      "factoryName": "欣銓科技鼎興廠TSP1",
+      "county": "新竹縣",
+      "maintainer": "汪順發",
+      "which": "Inv04",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 5,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第4台逆變器(SN碼: 66.66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "欣銓科技鼎興廠TSP1",
+      "county": "新竹縣",
+      "maintainer": "汪順發",
+      "which": "Inv01",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP1第1台逆變器(SN碼: 66 kW)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第1台逆變器(SN碼: 66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP1第1台逆變器(SN碼: 66 kW)日照值大於300W/m2，電流小於2A(第10串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP1第1台逆變器(SN碼: 66 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
       "factoryName": "欣銓科技鼎興廠TSP2",
       "county": "新竹縣",
       "maintainer": "汪順發",
       "which": "Inv01",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 10:00:00",
-      "impact": 3,
+      "time": "2026-12-05 15:30:00",
+      "impact": 10,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T10:00:00.000+08:00",
@@ -10034,6 +10768,120 @@
           "inv": 1,
           "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 09:30 到 2026-12-05 10:00",
           "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第10串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2，電流小於2A(第12串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第1台逆變器(SN碼: 75.24 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "欣銓科技鼎興廠TSP2",
+      "county": "新竹縣",
+      "maintainer": "汪順發",
+      "which": "Inv03",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 3,
+          "desc": "欣銓科技鼎興廠TSP2第3台逆變器(SN碼: 83.16 kW)日照值大於300W/m2，電流小於2A(第12串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第3台逆變器(SN碼: 83.16 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "欣銓科技鼎興廠TSP2",
+      "county": "新竹縣",
+      "maintainer": "汪順發",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "欣銓科技鼎興廠TSP2第2台逆變器(SN碼: 79.86 kW)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第2台逆變器(SN碼: 79.86 kW)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "欣銓科技鼎興廠TSP2第2台逆變器(SN碼: 79.86 kW)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "欣銓科技鼎興廠TSP2第2台逆變器(SN碼: 79.86 kW)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -10169,6 +11017,27 @@
           "inv": 4,
           "desc": "海創中心第4台逆變器(SN碼: 33kWp)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
           "errMsg": "海創中心第4台逆變器(SN碼: 33kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "特力家居高雄館",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv11",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 11,
+          "desc": "特力家居高雄館第11台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "特力家居高雄館第11台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -10892,8 +11761,8 @@
       "which": "Inv19",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 10:30:00",
-      "impact": 3,
+      "time": "2026-12-05 15:30:00",
+      "impact": 5,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T10:30:00.000+08:00",
@@ -10918,6 +11787,24 @@
           "alarmType": "發電效率不佳",
           "inv": 19,
           "desc": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 10:00 到 2026-12-05 10:30",
+          "errMsg": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 19,
+          "desc": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 13:00 到 2026-12-05 13:30",
+          "errMsg": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 19,
+          "desc": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
           "errMsg": "生利二期13區第19台逆變器(SN碼: 115.5kW-INV273)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
@@ -10952,8 +11839,8 @@
       "which": "Inv20",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 3,
+      "time": "2026-12-05 15:30:00",
+      "impact": 10,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T10:30:00.000+08:00",
@@ -10981,6 +11868,69 @@
           "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於600W/m2",
           "level": 9,
           "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第18串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第17串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2，電流小於2A(第14串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第20台逆變器(SN碼: 115.5kW-INV274)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
         }
       ]
     },
@@ -10991,8 +11941,8 @@
       "which": "Inv24",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 2,
+      "time": "2026-12-05 15:30:00",
+      "impact": 7,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T11:30:00.000+08:00",
@@ -11011,6 +11961,51 @@
           "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於600W/m2",
           "level": 9,
           "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 24,
+          "desc": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 24,
+          "desc": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 24,
+          "desc": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2，電流小於2A(第16串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 24,
+          "desc": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2，電流小於2A(第12串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 24,
+          "desc": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2，電流小於2A(第10串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第24台逆變器(SN碼: 92.4kW- ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
         }
       ]
     },
@@ -11021,8 +12016,8 @@
       "which": "Inv02",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 11:30:00",
-      "impact": 1,
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T11:30:00.000+08:00",
@@ -11030,6 +12025,177 @@
           "inv": 2,
           "desc": "生利二期13區第2台逆變器(SN碼: 115.5kW-INV254)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
           "errMsg": "生利二期13區第2台逆變器(SN碼: 115.5kW-INV254)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "生利二期13區第2台逆變器(SN碼: 115.5kW-INV254)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第2台逆變器(SN碼: 115.5kW-INV254)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv14",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 14,
+          "desc": "生利二期13區第14台逆變器(SN碼: 115.5kW-INV268)日照值大於300W/m2，電流小於2A(第17串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "生利二期13區第14台逆變器(SN碼: 115.5kW-INV268)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv01",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "生利二期13區第1台逆變器(SN碼: 115.5kW-INV253 )日照值大於300W/m2，電流小於2A(第20串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第1台逆變器(SN碼: 115.5kW-INV253 )日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "生利二期13區第1台逆變器(SN碼: 115.5kW-INV253 )日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第1台逆變器(SN碼: 115.5kW-INV253 )日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv25",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 25,
+          "desc": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2，電流小於2A(第12串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 25,
+          "desc": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 25,
+          "desc": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第25台逆變器(SN碼: 77kW-INV279)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv18",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 18,
+          "desc": "生利二期13區第18台逆變器(SN碼: 115.5kW-INV272 ?)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第18台逆變器(SN碼: 115.5kW-INV272 ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 18,
+          "desc": "生利二期13區第18台逆變器(SN碼: 115.5kW-INV272 ?)日照值大於300W/m2，電流小於2A(第20串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第18台逆變器(SN碼: 115.5kW-INV272 ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv23",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 23,
+          "desc": "生利二期13區第23台逆變器(SN碼: 100.1kW-INV277 ?)日照值大於300W/m2，電流小於2A(第19串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第23台逆變器(SN碼: 100.1kW-INV277 ?)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "生利二期13區",
+      "county": "屏東縣",
+      "maintainer": "李孟家",
+      "which": "Inv22",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 22,
+          "desc": "生利二期13區第22台逆變器(SN碼: 107.8kW-INV276 ?)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "生利二期13區第22台逆變器(SN碼: 107.8kW-INV276 ?)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -11042,8 +12208,8 @@
       "which": "Inv15",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 11:00:00",
-      "impact": 2,
+      "time": "2026-12-05 15:30:00",
+      "impact": 5,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:30:00.000+08:00",
@@ -11060,6 +12226,33 @@
           "inv": 15,
           "desc": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 10:30 到 2026-12-05 11:00",
           "errMsg": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第2串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "矽品-中科廠第15台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -11093,8 +12286,8 @@
       "which": "Inv01",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 1,
+      "time": "2026-12-05 14:30:00",
+      "impact": 2,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T12:00:00.000+08:00",
@@ -11102,6 +12295,225 @@
           "inv": 1,
           "desc": "矽品-中科廠第1台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
           "errMsg": "矽品-中科廠第1台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "矽品-中科廠第1台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "矽品-中科廠第1台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "矽品-中科廠",
+      "county": "台中市",
+      "maintainer": "維運二課",
+      "which": "Inv14",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 14,
+          "desc": "矽品-中科廠第14台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "矽品-中科廠第14台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "矽品-中科廠",
+      "county": "台中市",
+      "maintainer": "維運二課",
+      "which": "Inv47",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 47,
+          "desc": "矽品-中科廠第47台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "矽品-中科廠第47台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "矽品-中科廠",
+      "county": "台中市",
+      "maintainer": "維運二課",
+      "which": "Inv37",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 37,
+          "desc": "矽品-中科廠第37台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "矽品-中科廠第37台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "福斯商旅頂立台南展示中心",
+      "county": "台南市",
+      "maintainer": "N/A",
+      "which": "Inv01",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:00:00",
+      "impact": 15,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第8串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第6串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第11串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T09:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第3串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第3串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第4串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第4串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第3串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第3串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T11:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第4串)，時間: 2026-12-05 11:00 到 2026-12-05 11:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第4串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第6串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)MPPT異常(第6串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第6串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第6串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 1,
+          "desc": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "福斯商旅頂立台南展示中心第1台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -11114,8 +12526,8 @@
       "which": "Inv02",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 7,
+      "time": "2026-12-05 15:00:00",
+      "impact": 12,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:00:00.000+08:00",
@@ -11176,6 +12588,51 @@
           "alarmType": "發電效率不佳",
           "inv": 2,
           "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
+          "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)MPPT異常(第2串)，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)MPPT異常(第2串)",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 2,
+          "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第2串)，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)有日照但串列未發電(第2串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第9串)，時間: 2026-12-05 13:00 到 2026-12-05 13:30",
+          "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第4串)，時間: 2026-12-05 13:30 到 2026-12-05 14:00",
+          "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
           "errMsg": "福斯商旅頂立台南展示中心第2台逆變器(SN碼: Delta_M100A_283)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
@@ -11300,14 +12757,32 @@
       "which": "Inv13",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 09:00:00",
-      "impact": 1,
+      "time": "2026-12-05 15:00:00",
+      "impact": 3,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T09:00:00.000+08:00",
           "alarmType": "發電效率不佳",
           "inv": 13,
           "desc": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 08:30 到 2026-12-05 09:00",
+          "errMsg": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 13,
+          "desc": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 13,
+          "desc": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
           "errMsg": "芳生螺絲二期第13台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
@@ -11339,6 +12814,87 @@
           "inv": 14,
           "desc": "芳生螺絲二期第14台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 10:30 到 2026-12-05 11:00",
           "errMsg": "芳生螺絲二期第14台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "芳生螺絲二期",
+      "county": "高雄市",
+      "maintainer": "NA",
+      "which": "Inv19",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 13:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 19,
+          "desc": "芳生螺絲二期第19台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "芳生螺絲二期第19台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "芳生螺絲二期",
+      "county": "高雄市",
+      "maintainer": "NA",
+      "which": "Inv17",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 13:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 17,
+          "desc": "芳生螺絲二期第17台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "芳生螺絲二期第17台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "芳生螺絲二期",
+      "county": "高雄市",
+      "maintainer": "NA",
+      "which": "Inv15",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 15,
+          "desc": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "芳生螺絲二期第15台逆變器(SN碼: N/A)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -11735,8 +13291,8 @@
       "which": "Inv20",
       "lastAlarmType": "發電效率不佳",
       "lastColorLabel": "orange",
-      "time": "2026-12-05 12:00:00",
-      "impact": 1,
+      "time": "2026-12-05 14:30:00",
+      "impact": 2,
       "allAlarms": [
         {
           "timestamp": "2026-12-05T12:00:00.000+08:00",
@@ -11744,6 +13300,15 @@
           "inv": 20,
           "desc": "鉅橡第20台逆變器(SN碼: Delta_M20A_220_23.92kWp)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
           "errMsg": "鉅橡第20台逆變器(SN碼: Delta_M20A_220_23.92kWp)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 20,
+          "desc": "鉅橡第20台逆變器(SN碼: Delta_M20A_220_23.92kWp)日照值大於300W/m2，電流小於2A(第1串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "鉅橡第20台逆變器(SN碼: Delta_M20A_220_23.92kWp)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -11855,6 +13420,96 @@
       ]
     },
     {
+      "factoryName": "長榮國際儲運一期",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T13:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於600W/m2，RA值低於60%，時間: 2026-12-05 12:30 到 2026-12-05 13:00",
+          "errMsg": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於600W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "長榮國際儲運一期第2台逆變器(SN碼: 31.72kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "長榮國際儲運一期",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv04",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 14:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T14:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "長榮國際儲運一期第4台逆變器(SN碼: 31.72kWp)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 14:00 到 2026-12-05 14:30",
+          "errMsg": "長榮國際儲運一期第4台逆變器(SN碼: 31.72kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "長榮國際儲運一期",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv05",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:00:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 5,
+          "desc": "長榮國際儲運一期第5台逆變器(SN碼: 31.72kWp)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "長榮國際儲運一期第5台逆變器(SN碼: 31.72kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 5,
+          "desc": "長榮國際儲運一期第5台逆變器(SN碼: 31.72kWp)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "長榮國際儲運一期第5台逆變器(SN碼: 31.72kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
       "factoryName": "長榮國際儲運二期",
       "county": "台中市",
       "maintainer": "汪順發",
@@ -11897,6 +13552,45 @@
           "inv": 3,
           "desc": "長榮國際儲運二期第3台逆變器(SN碼: 40KTL-M3 32.025k)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 11:30 到 2026-12-05 12:00",
           "errMsg": "長榮國際儲運二期第3台逆變器(SN碼: 40KTL-M3 32.025k)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "長榮國際儲運二期",
+      "county": "台中市",
+      "maintainer": "汪順發",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2，電流小於2A(第5串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2，電流小於2A(第3串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2，電流小於2A(第7串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "長榮國際儲運二期第2台逆變器(SN碼: 40KTL-M3 31.72k)日照值大於300W/m2",
           "level": 9,
           "colorLabel": "orange"
         }
@@ -12069,6 +13763,159 @@
           "desc": "雲豹-路竹三爺埤第三型第1台逆變器(SN碼: 6T2289037998)日照值大於300W/m2，電流小於2A(第14串)，時間: 2026-12-05 08:00 到 2026-12-05 08:30",
           "errMsg": "雲豹-路竹三爺埤第三型第1台逆變器(SN碼: 6T2289037998)日照值大於300W/m2",
           "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "雲豹-路竹三爺埤第三型",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv04",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 12:30:00",
+      "impact": 2,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 4,
+          "desc": "雲豹-路竹三爺埤第三型第4台逆變器(SN碼: 6T2289048181)有日照但串列未發電(第18串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "雲豹-路竹三爺埤第三型第4台逆變器(SN碼: 6T2289048181)有日照但串列未發電(第18串)",
+          "level": 2,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T12:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 4,
+          "desc": "雲豹-路竹三爺埤第三型第4台逆變器(SN碼: 6T2289048181)MPPT異常(第18串)，時間: 2026-12-05 12:00 到 2026-12-05 12:30",
+          "errMsg": "雲豹-路竹三爺埤第三型第4台逆變器(SN碼: 6T2289048181)MPPT異常(第18串)",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "雲豹-路竹三鎮埤",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv02",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 3,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:00:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2，電流小於2A(第17串)，時間: 2026-12-05 14:30 到 2026-12-05 15:00",
+          "errMsg": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2，電流小於2A(第15串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        },
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 2,
+          "desc": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2，電流小於2A(第13串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "雲豹-路竹三鎮埤第2台逆變器(SN碼: 116.64kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "雲豹-路竹三鎮埤",
+      "county": "高雄市",
+      "maintainer": "李孟家",
+      "which": "Inv07",
+      "lastAlarmType": "發電效率不佳",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 15:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T15:30:00.000+08:00",
+          "alarmType": "發電效率不佳",
+          "inv": 7,
+          "desc": "雲豹-路竹三鎮埤第7台逆變器(SN碼: 116.64kWp)日照值大於300W/m2，電流小於2A(第17串)，時間: 2026-12-05 15:00 到 2026-12-05 15:30",
+          "errMsg": "雲豹-路竹三鎮埤第7台逆變器(SN碼: 116.64kWp)日照值大於300W/m2",
+          "level": 9,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "BM10倉庫(二期)",
+      "county": "台中市",
+      "maintainer": "維運二課-汪順發",
+      "which": "Inv01",
+      "lastAlarmType": "部份通訊異常",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 16:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
+          "alarmType": "部份通訊異常",
+          "inv": 1,
+          "desc": "BM10倉庫(二期)第1台日照計數值為0，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
+          "errMsg": "BM10倉庫(二期)第1台日照計數值為0",
+          "level": 3,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "BM10製漿(二期)",
+      "county": "台中市",
+      "maintainer": "維運二課-汪順發",
+      "which": "Inv01",
+      "lastAlarmType": "部份通訊異常",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 16:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
+          "alarmType": "部份通訊異常",
+          "inv": 1,
+          "desc": "BM10製漿(二期)第1台日照計數值為0，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
+          "errMsg": "BM10製漿(二期)第1台日照計數值為0",
+          "level": 3,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "BM7倉庫&BM10倉庫(一期)",
+      "county": "台中市",
+      "maintainer": "維運二課-汪順發",
+      "which": "Inv01",
+      "lastAlarmType": "部份通訊異常",
+      "lastColorLabel": "orange",
+      "time": "2026-12-05 16:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-05T16:30:00.000+08:00",
+          "alarmType": "部份通訊異常",
+          "inv": 1,
+          "desc": "BM7倉庫&BM10倉庫(一期)第1台日照計數值為0，時間: 2026-12-05 16:00 到 2026-12-05 16:30",
+          "errMsg": "BM7倉庫&BM10倉庫(一期)第1台日照計數值為0",
+          "level": 3,
           "colorLabel": "orange"
         }
       ]
