@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-10_07-00",
+    "updatedAt": "2026-12-10 07:02:13",
+    "totalSitesWithAlarms": 48,
+    "totalDistinctIssues": 118,
+    "totalRawAlarms": 118,
+    "severityCounts": {
+      "red": 114,
+      "orange": 4,
+      "white": 0
+    },
+    "topAlarmType": "裝置斷訊",
+    "topSite": "台瑞電氣",
+    "filename": "snapshots/2026-12-10_07-00.json"
+  },
+  {
     "snapshotId": "2026-12-09_15-00",
     "updatedAt": "2026-12-09 15:26:13",
     "totalSitesWithAlarms": 74,
