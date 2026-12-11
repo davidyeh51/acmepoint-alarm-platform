@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-11_19-00",
+    "updatedAt": "2026-12-11 19:53:56",
+    "totalSitesWithAlarms": 69,
+    "totalDistinctIssues": 274,
+    "totalRawAlarms": 532,
+    "severityCounts": {
+      "red": 133,
+      "orange": 141,
+      "white": 0
+    },
+    "topAlarmType": "發電效率不佳",
+    "topSite": "台瑞電氣",
+    "filename": "snapshots/2026-12-11_19-00.json"
+  },
+  {
     "snapshotId": "2026-12-10_20-00",
     "updatedAt": "2026-12-10 20:45:24",
     "totalSitesWithAlarms": 68,
