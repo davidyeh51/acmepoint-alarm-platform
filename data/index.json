@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-17_10-00",
+    "updatedAt": "2026-12-17 10:58:37",
+    "totalSitesWithAlarms": 58,
+    "totalDistinctIssues": 182,
+    "totalRawAlarms": 295,
+    "severityCounts": {
+      "red": 131,
+      "orange": 51,
+      "white": 0
+    },
+    "topAlarmType": "裝置斷訊",
+    "topSite": "生利二期13區",
+    "filename": "snapshots/2026-12-17_10-00.json"
+  },
+  {
     "snapshotId": "2026-12-16_18-00",
     "updatedAt": "2026-12-16 18:03:45",
     "totalSitesWithAlarms": 82,
