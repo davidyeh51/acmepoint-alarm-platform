@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "snapshotId": "2026-12-19_15-00",
-    "updatedAt": "2026-12-19 15:23:36",
+    "snapshotId": "2026-12-19_21-00",
+    "updatedAt": "2026-12-19 21:48:29",
     "totalSitesWithAlarms": 61,
-    "totalDistinctIssues": 173,
-    "totalRawAlarms": 237,
+    "totalDistinctIssues": 175,
+    "totalRawAlarms": 240,
     "severityCounts": {
-      "red": 136,
-      "orange": 37,
+      "red": 137,
+      "orange": 38,
       "white": 0
     }
   },
@@ -16,27 +16,27 @@
       {
         "type": "裝置斷訊",
         "count": 111,
-        "percentage": 64.2
+        "percentage": 63.4
       },
       {
         "type": "發電效率不佳",
         "count": 28,
-        "percentage": 16.2
+        "percentage": 16.0
       },
       {
         "type": "系統未連線",
         "count": 17,
-        "percentage": 9.8
+        "percentage": 9.7
       },
       {
         "type": "發電數據異常",
-        "count": 9,
-        "percentage": 5.2
+        "count": 10,
+        "percentage": 5.7
       },
       {
         "type": "部份通訊異常",
-        "count": 8,
-        "percentage": 4.6
+        "count": 9,
+        "percentage": 5.1
       }
     ],
     "siteRankings": [
@@ -97,7 +97,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-19 15:00:00"
+        "latestTime": "2026-12-19 16:00:00"
       },
       {
         "factoryName": "高振二期",
@@ -229,7 +229,7 @@
           "發電數據異常": 3
         },
         "worstColor": "red",
-        "latestTime": "2026-12-19 15:00:00"
+        "latestTime": "2026-12-19 17:00:00"
       },
       {
         "factoryName": "joe_test",
@@ -290,7 +290,7 @@
           "發電數據異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-19 15:00:00"
+        "latestTime": "2026-12-19 16:30:00"
       },
       {
         "factoryName": "東和一期",
@@ -405,7 +405,7 @@
           "發電數據異常": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-19 15:00:00"
+        "latestTime": "2026-12-19 17:00:00"
       },
       {
         "factoryName": "仁美商標",
@@ -479,6 +479,42 @@
         "latestTime": "2026-12-19 11:00:00"
       },
       {
+        "factoryName": "裕益竹北廠",
+        "county": "新竹縣",
+        "maintainer": "維運二課",
+        "distinctIssuesCount": 2,
+        "totalRawAlarms": 2,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv03",
+          "系統斷線"
+        ],
+        "alarmTypeCounts": {
+          "部份通訊異常": 1,
+          "發電效率不佳": 1
+        },
+        "worstColor": "orange",
+        "latestTime": "2026-12-19 19:00:00"
+      },
+      {
+        "factoryName": "鉅橡",
+        "county": "台南市",
+        "maintainer": "維運一課",
+        "distinctIssuesCount": 2,
+        "totalRawAlarms": 2,
+        "devicesCount": 2,
+        "devicesList": [
+          "Inv01",
+          "Inv10"
+        ],
+        "alarmTypeCounts": {
+          "部份通訊異常": 1,
+          "發電數據異常": 1
+        },
+        "worstColor": "red",
+        "latestTime": "2026-12-19 16:30:00"
+      },
+      {
         "factoryName": "大南方資源再生",
         "county": "台南市",
         "maintainer": "-",
@@ -517,7 +553,7 @@
         "county": "南投縣",
         "maintainer": "維運二課",
         "distinctIssuesCount": 1,
-        "totalRawAlarms": 3,
+        "totalRawAlarms": 4,
         "devicesCount": 1,
         "devicesList": [
           "系統斷線"
@@ -526,7 +562,7 @@
           "系統未連線": 1
         },
         "worstColor": "red",
-        "latestTime": "2026-12-19 10:30:00"
+        "latestTime": "2026-12-19 20:15:00"
       },
       {
         "factoryName": "BM7倉庫(二期)",
@@ -737,22 +773,6 @@
         "latestTime": "2026-12-19 00:00:00"
       },
       {
-        "factoryName": "裕益竹北廠",
-        "county": "新竹縣",
-        "maintainer": "維運二課",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv03"
-        ],
-        "alarmTypeCounts": {
-          "發電效率不佳": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-19 10:30:00"
-      },
-      {
         "factoryName": "Chemik Y1-5A",
         "county": "彰化縣",
         "maintainer": "維運二課",
@@ -831,22 +851,6 @@
         },
         "worstColor": "red",
         "latestTime": "2026-12-19 00:00:00"
-      },
-      {
-        "factoryName": "鉅橡",
-        "county": "台南市",
-        "maintainer": "維運一課",
-        "distinctIssuesCount": 1,
-        "totalRawAlarms": 1,
-        "devicesCount": 1,
-        "devicesList": [
-          "Inv01"
-        ],
-        "alarmTypeCounts": {
-          "部份通訊異常": 1
-        },
-        "worstColor": "orange",
-        "latestTime": "2026-12-19 07:30:00"
       },
       {
         "factoryName": "東哥二期",
@@ -1124,33 +1128,33 @@
     "countyDistribution": [
       {
         "county": "台南市",
-        "count": 63,
-        "percentage": 36.4
+        "count": 64,
+        "percentage": 36.6
       },
       {
         "county": "台中市",
         "count": 34,
-        "percentage": 19.7
+        "percentage": 19.4
       },
       {
         "county": "高雄市",
         "count": 28,
-        "percentage": 16.2
+        "percentage": 16.0
       },
       {
         "county": "雲林縣",
         "count": 16,
-        "percentage": 9.2
+        "percentage": 9.1
       },
       {
         "county": "桃園市",
         "count": 9,
-        "percentage": 5.2
+        "percentage": 5.1
       },
       {
         "county": "彰化縣",
         "count": 9,
-        "percentage": 5.2
+        "percentage": 5.1
       },
       {
         "county": "嘉義縣",
@@ -1159,13 +1163,13 @@
       },
       {
         "county": "新竹縣",
-        "count": 4,
-        "percentage": 2.3
+        "count": 5,
+        "percentage": 2.9
       },
       {
         "county": "台北市",
         "count": 2,
-        "percentage": 1.2
+        "percentage": 1.1
       },
       {
         "county": "屏東縣",
@@ -1186,18 +1190,18 @@
     "maintainerDistribution": [
       {
         "maintainer": "維運一課",
-        "count": 50,
-        "percentage": 28.9
+        "count": 51,
+        "percentage": 29.1
       },
       {
         "maintainer": "汪順發",
         "count": 31,
-        "percentage": 17.9
+        "percentage": 17.7
       },
       {
         "maintainer": "羅健國",
         "count": 22,
-        "percentage": 12.7
+        "percentage": 12.6
       },
       {
         "maintainer": "郭文奇",
@@ -1211,13 +1215,13 @@
       },
       {
         "maintainer": "維運二課",
-        "count": 11,
-        "percentage": 6.4
+        "count": 12,
+        "percentage": 6.9
       },
       {
         "maintainer": "-",
         "count": 11,
-        "percentage": 6.4
+        "percentage": 6.3
       },
       {
         "maintainer": "李孟家",
@@ -1227,7 +1231,7 @@
       {
         "maintainer": "維運二課-汪順發",
         "count": 6,
-        "percentage": 3.5
+        "percentage": 3.4
       },
       {
         "maintainer": "姜興中",
@@ -1237,7 +1241,7 @@
       {
         "maintainer": "李昀璁",
         "count": 2,
-        "percentage": 1.2
+        "percentage": 1.1
       },
       {
         "maintainer": "楊智傑",
@@ -1542,8 +1546,8 @@
       "which": "系統斷線",
       "lastAlarmType": "系統未連線",
       "lastColorLabel": "red",
-      "time": "2026-12-19 10:30:00",
-      "impact": 3,
+      "time": "2026-12-19 20:15:00",
+      "impact": 4,
       "allAlarms": [
         {
           "timestamp": "2026-12-19T03:45:00.022+08:00",
@@ -1568,6 +1572,15 @@
           "alarmType": "系統未連線",
           "inv": null,
           "desc": "東毓 斷線，最後一筆資料時間為2026-12-19 09:55",
+          "errMsg": "",
+          "level": 6,
+          "colorLabel": "red"
+        },
+        {
+          "timestamp": "2026-12-19T20:15:00.015+08:00",
+          "alarmType": "系統未連線",
+          "inv": null,
+          "desc": "東毓 斷線，最後一筆資料時間為2026-12-19 19:36",
           "errMsg": "",
           "level": 6,
           "colorLabel": "red"
@@ -1644,14 +1657,14 @@
       "which": "Inv06",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 6,
-          "desc": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電，時間: 2026-12-19 16:30 到 2026-12-19 17:00",
           "errMsg": "BM7倉庫&BM10倉庫(一期)第6台逆變器(SN碼: 69.09KWp)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1665,14 +1678,14 @@
       "which": "Inv05",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 5,
-          "desc": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 16:30 到 2026-12-19 17:00",
           "errMsg": "FCS4期第5台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1686,14 +1699,14 @@
       "which": "Inv13",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 13,
-          "desc": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 16:30 到 2026-12-19 17:00",
           "errMsg": "FCS4期第13台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1707,14 +1720,14 @@
       "which": "Inv14",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 17:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T17:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 14,
-          "desc": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電，時間: 2026-12-19 16:30 到 2026-12-19 17:00",
           "errMsg": "FCS4期第14台逆變器(SN碼: N/A)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1749,14 +1762,14 @@
       "which": "系統斷線",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "orange",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 16:30:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T16:30:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": null,
-          "desc": "彩邦界(仁德廠)的整場無有效發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "彩邦界(仁德廠)的整場無有效發電，時間: 2026-12-19 16:00 到 2026-12-19 16:30",
           "errMsg": "彩邦界(仁德廠)的整場無有效發電",
           "level": 2,
           "colorLabel": "orange"
@@ -1770,14 +1783,14 @@
       "which": "Inv12",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 16:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T16:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 12,
-          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電，時間: 2026-12-19 15:30 到 2026-12-19 16:00",
           "errMsg": "新陽第12台逆變器(SN碼: 22.88kW 已報價換監控系統)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1791,14 +1804,14 @@
       "which": "Inv15",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 16:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T16:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 15,
-          "desc": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電，時間: 2026-12-19 15:30 到 2026-12-19 16:00",
           "errMsg": "新陽第15台逆變器(SN碼: 22.88kW)變流器未發電",
           "level": 2,
           "colorLabel": "red"
@@ -1812,15 +1825,36 @@
       "which": "Inv21",
       "lastAlarmType": "發電數據異常",
       "lastColorLabel": "red",
-      "time": "2026-12-19 15:00:00",
+      "time": "2026-12-19 16:00:00",
       "impact": 1,
       "allAlarms": [
         {
-          "timestamp": "2026-12-19T15:00:00.000+08:00",
+          "timestamp": "2026-12-19T16:00:00.000+08:00",
           "alarmType": "發電數據異常",
           "inv": 21,
-          "desc": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電，時間: 2026-12-19 14:30 到 2026-12-19 15:00",
+          "desc": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電，時間: 2026-12-19 15:30 到 2026-12-19 16:00",
           "errMsg": "新陽第21台逆變器(SN碼: 20.8kW)變流器未發電",
+          "level": 2,
+          "colorLabel": "red"
+        }
+      ]
+    },
+    {
+      "factoryName": "鉅橡",
+      "county": "台南市",
+      "maintainer": "維運一課",
+      "which": "Inv10",
+      "lastAlarmType": "發電數據異常",
+      "lastColorLabel": "red",
+      "time": "2026-12-19 16:30:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-19T16:30:00.000+08:00",
+          "alarmType": "發電數據異常",
+          "inv": 10,
+          "desc": "鉅橡第10台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)變流器未發電，時間: 2026-12-19 16:00 到 2026-12-19 16:30",
+          "errMsg": "鉅橡第10台逆變器(SN碼: Schneider_Conext_TL_20000_E_23.92kWp)變流器未發電",
           "level": 2,
           "colorLabel": "red"
         }
@@ -5445,6 +5479,27 @@
           "inv": null,
           "desc": "新陽的模組溫度大於80度C，時間: 2026-12-18 23:30 到 2026-12-19 00:00",
           "errMsg": "新陽的模組溫度大於80度C",
+          "level": 3,
+          "colorLabel": "orange"
+        }
+      ]
+    },
+    {
+      "factoryName": "裕益竹北廠",
+      "county": "新竹縣",
+      "maintainer": "維運二課",
+      "which": "系統斷線",
+      "lastAlarmType": "部份通訊異常",
+      "lastColorLabel": "orange",
+      "time": "2026-12-19 19:00:00",
+      "impact": 1,
+      "allAlarms": [
+        {
+          "timestamp": "2026-12-19T19:00:00.000+08:00",
+          "alarmType": "部份通訊異常",
+          "inv": null,
+          "desc": "裕益竹北廠的環境溫度大於60度C，時間: 2026-12-19 18:30 到 2026-12-19 19:00",
+          "errMsg": "裕益竹北廠的環境溫度大於60度C",
           "level": 3,
           "colorLabel": "orange"
         }
