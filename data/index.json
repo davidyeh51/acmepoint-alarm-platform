@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-20_09-00",
+    "updatedAt": "2026-12-20 09:39:21",
+    "totalSitesWithAlarms": 59,
+    "totalDistinctIssues": 153,
+    "totalRawAlarms": 154,
+    "severityCounts": {
+      "red": 141,
+      "orange": 12,
+      "white": 0
+    },
+    "topAlarmType": "裝置斷訊",
+    "topSite": "新陽",
+    "filename": "snapshots/2026-12-20_09-00.json"
+  },
+  {
     "snapshotId": "2026-12-19_21-00",
     "updatedAt": "2026-12-19 21:48:29",
     "totalSitesWithAlarms": 61,
