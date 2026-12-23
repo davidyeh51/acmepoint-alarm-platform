@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-23_19-00",
+    "updatedAt": "2026-12-23 19:07:46",
+    "totalSitesWithAlarms": 71,
+    "totalDistinctIssues": 347,
+    "totalRawAlarms": 3183,
+    "severityCounts": {
+      "red": 136,
+      "orange": 211,
+      "white": 0
+    },
+    "topAlarmType": "發電效率不佳",
+    "topSite": "新陽",
+    "filename": "snapshots/2026-12-23_19-00.json"
+  },
+  {
     "snapshotId": "2026-12-23_11-00",
     "updatedAt": "2026-12-23 11:02:58",
     "totalSitesWithAlarms": 64,
