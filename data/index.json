@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-24_18-00",
+    "updatedAt": "2026-12-24 18:01:58",
+    "totalSitesWithAlarms": 77,
+    "totalDistinctIssues": 363,
+    "totalRawAlarms": 3225,
+    "severityCounts": {
+      "red": 133,
+      "orange": 230,
+      "white": 0
+    },
+    "topAlarmType": "發電效率不佳",
+    "topSite": "矽品-中科廠",
+    "filename": "snapshots/2026-12-24_18-00.json"
+  },
+  {
     "snapshotId": "2026-12-24_10-00",
     "updatedAt": "2026-12-24 10:59:41",
     "totalSitesWithAlarms": 62,
