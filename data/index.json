@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-25_10-00",
+    "updatedAt": "2026-12-25 10:52:51",
+    "totalSitesWithAlarms": 57,
+    "totalDistinctIssues": 266,
+    "totalRawAlarms": 1180,
+    "severityCounts": {
+      "red": 137,
+      "orange": 129,
+      "white": 0
+    },
+    "topAlarmType": "發電效率不佳",
+    "topSite": "生利二期13區",
+    "filename": "snapshots/2026-12-25_10-00.json"
+  },
+  {
     "snapshotId": "2026-12-24_18-00",
     "updatedAt": "2026-12-24 18:01:58",
     "totalSitesWithAlarms": 77,
