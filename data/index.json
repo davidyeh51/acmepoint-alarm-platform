@@ -1,5 +1,20 @@
 [
   {
+    "snapshotId": "2026-12-26_17-00",
+    "updatedAt": "2026-12-26 17:21:41",
+    "totalSitesWithAlarms": 60,
+    "totalDistinctIssues": 280,
+    "totalRawAlarms": 1087,
+    "severityCounts": {
+      "red": 164,
+      "orange": 116,
+      "white": 0
+    },
+    "topAlarmType": "裝置斷訊",
+    "topSite": "東和三期",
+    "filename": "snapshots/2026-12-26_17-00.json"
+  },
+  {
     "snapshotId": "2026-12-26_10-00",
     "updatedAt": "2026-12-26 10:43:31",
     "totalSitesWithAlarms": 50,
